@@ -74,4 +74,5 @@ deposited as a permanent Zenodo archive on acceptance; a DOI will be added here.
 ## Notes
 
 - This is a single-blind submission; the repository is not anonymised.
-- License: to be finalised before publication.
+- License: MIT (see [`LICENSE`](LICENSE)). Model-generated transcripts and derived
+  data may additionally be reused under CC BY 4.0.
