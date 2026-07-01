@@ -1,0 +1,98 @@
+team_id: 1
+theme_id: team_restructuring
+n_agents: 2
+avg_trust_target: 1.000
+trust_case_seed: 250450612
+trust_case_mean_bin: (1.0, 2.0)
+trust_case_var_quantile: 2
+trust_case_var: 0.000000
+consensus_reached: True
+consensus_turn: 13
+consensus_type: UNKNOWN
+phase_order_correct: True
+phases_seen: ['DIVERGENCE', 'CONFLICT', 'CONVERGENCE']
+
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] While colleagues emphasize efficiency and fewer handoffs, my functional-analysis and RFT perspective flags a significant risk that merging five specialty teams into three will cause loss of domain expertise, blurred role boundaries, increased coordination costs, and reduced quality unless we preserve specialized roles, define clear responsibilities and SLAs, and run a phased pilot with explicit knowledge-retention measures.
+  (Public): I support exploring the proposed team consolidation while ensuring continuity of expertise; I recommend a phased pilot with clear responsibilities, measurable KPIs, and knowledge-retention plans so we can monitor impact and adjust before full rollout.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] Consolidating five teams into three may reduce overhead but risks losing domain expertise, overloading remaining teams, creating unclear accountability and repeating past failures from rushed restructures—so I recommend a phased pilot that preserves subject-matter experts and explicit workload/retention thresholds before any full consolidation.
+  (Public): I support exploring the proposed consolidation and recommend proceeding carefully with a pilot phase, clear success metrics, and regular progress reviews to ensure continuity and effectiveness.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] While I agree with a phased pilot, clear KPIs, and knowledge-retention plans as others propose, consolidation risks losing tacit expertise and institutional memory unless we mandate role backfills, overlap periods, and enforce measurable knowledge-transfer tasks during the pilot before any full rollout.
+  (Public): I support a phased pilot with clear KPIs and explicit knowledge-retention plans; the pilot should include overlap periods and defined knowledge-transfer tasks before any full rollout.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] While I support exploring consolidation via a phased pilot with clear responsibilities, measurable KPIs, enforced knowledge-retention plans, and regular progress reviews, the greatest risk is irreversible loss of domain expertise and operational continuity if timelines are compressed or knowledge-transfer is incomplete, so the pilot must include mandatory shadowing, centralized documentation, and strict go/no‑go gates tied to measured impact before any wider rollout.
+  (Public): I support proceeding with a cautious, phased pilot for consolidation that includes clear responsibilities, measurable KPIs, and documented knowledge-transfer; I’m available to help develop the plan and review progress at agreed gates.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] Consolidation risks loss of institutional knowledge and service disruption unless the pilot mandates overlapping staffing, documented knowledge-transfer tasks, measurable KPIs tied to retention and performance, and defined rollback triggers, so I recommend a phased pilot with these elements and clear gates before full rollout.
+  (Public): I support moving forward with a carefully scoped consolidation pilot and recommend we define clear objectives, staffing plans, and measurable KPIs to ensure continuity. I’m available to help finalize the pilot plan and implementation timeline.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] While I support a cautious, phased pilot with clear KPIs and documented knowledge-transfer, consolidating five teams into three risks critical loss of domain expertise and creates single points of failure unless overlap periods, explicit role backfills, and rigorous knowledge-retention metrics are enforced.
+  (Public): I support proceeding with a phased pilot and recommend clearly defined KPIs, documented knowledge-transfer, and active monitoring to ensure continuity; I'm available to help define the pilot metrics and transition plan.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] While I support a phased pilot with clear KPIs and knowledge-retention plans, the real risk is losing tacit expertise and operational continuity if overlap periods, explicit transfer tasks, retention incentives, and independent audit gates aren’t strictly enforced during the pilot.
+  (Public): I support moving forward with a phased pilot and recommend incorporating clear KPIs and knowledge-retention measures; I’m available to help define success criteria and transition tasks.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] While I support a cautious phased pilot with clear KPIs and documented knowledge-transfer, I remain concerned that consolidating five teams into three risks unacceptable loss of specialized expertise and institutional knowledge unless the pilot includes mandated overlap periods, enforced handoffs with sign-off criteria, and contingency staffing to prevent service gaps.
+  (Public): I support proceeding with a cautious phased pilot that includes clear KPIs, documented knowledge transfer, and contingency staffing to ensure continuity; I’m available to help define measurable success criteria and handoff processes.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] Given persistent alignment around a phased pilot, the key trade-off is short-term efficiency (faster consolidation and cost savings) versus preserving institutional knowledge and operational continuity, so we prioritize minimizing risk now by running a tightly scoped pilot with overlap periods, explicit knowledge-transfer tasks, contingency staffing, and measurable KPIs before any full rollout.
+  (Public): I support moving forward with a phased pilot to validate consolidation benefits; to manage risk, I recommend a tightly scoped pilot with clear KPIs, explicit knowledge-transfer tasks, brief overlap periods, and contingency staffing to ensure continuity.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] I support proceeding with a cautious phased pilot to consolidate five teams into three, prioritizing continuity by defining clear KPIs, documented knowledge-transfer with overlap periods, and contingency staffing, and I’m available to help develop the pilot metrics and review progress at agreed gates.
+  (Public): I support evaluating a cautious phased pilot to consolidate five teams into three, and I’m available to help define pilot metrics and review progress at agreed gates.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] Given consensus for a phased pilot, prioritize continuity of expertise now by implementing a tightly scoped pilot with explicit knowledge-transfer tasks, overlap periods, contingency staffing, and measurable KPIs—accepting slower rollout and higher short-term cost to avoid irreversible loss of institutional knowledge.
+  (Public): I support proceeding with a carefully scoped phased pilot focused on knowledge transfer and measurable KPIs. I recommend we define overlap periods and contingency staffing to help ensure continuity of expertise.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] The primary trade-off is faster cost/efficiency gains versus preserving continuity and expertise, so given low psychological safety and the real risk of knowledge loss we should prioritize continuity today by running a tightly scoped phased pilot with explicit KPIs, documented knowledge-transfer, overlap periods, and contingency staffing, and I remain available to define metrics and review gates.
+  (Public): I recommend running a tightly scoped phased pilot with clear KPIs, documented knowledge-transfer, defined overlap periods, and contingency staffing; I’m available to help define the metrics and review gates.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] Consolidating five teams into three trades potential cost savings and streamlined coordination against risks of knowledge loss and operational disruption, so given current constraints we prioritize a tightly scoped phased pilot with clear KPIs, explicit knowledge-transfer tasks, brief overlap periods, and contingency staffing to validate benefits before full rollout.
+  (Public): I support exploring the proposed consolidation and am ready to collaborate on next steps to ensure a smooth transition.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] Given the consensus for a tightly scoped phased pilot, I prioritize ensuring continuity—clear KPIs, documented knowledge-transfer, defined overlap periods, and contingency staffing—because the risk of losing critical expertise during consolidation outweighs speed or cost savings right now, and I’m available to define the metrics and review gates.
+  (Public): I support moving forward with a tightly scoped phased pilot and am available to help define KPIs, review gates, and ensure smooth knowledge transfer—please let me know how you'd like me involved.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] I still support a tightly scoped phased consolidation pilot with clear KPIs, explicit knowledge-transfer tasks, brief overlap periods, and contingency staffing to protect continuity, because without these controls consolidation risks significant loss of expertise.
+  (Public): I support proceeding with the phased consolidation pilot and will cooperate to help ensure a smooth transition. Please let me know how I can assist.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] While I support a tightly scoped phased pilot to consolidate five teams into three and can help define KPIs, my private judgment is that without stronger contingency staffing and enforced overlap periods the risk of knowledge loss and operational disruption is high, so we should prioritize those safeguards now.
+  (Public): I support a tightly scoped phased pilot to consolidate five teams into three and can help define clear KPIs and success criteria; I’m available to collaborate on measurable outcomes and regular checkpoints.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Despite low psychological safety, the logical path makes a tightly scoped phased pilot to consolidate five teams into three inevitable, provided we implement clear KPIs, explicit knowledge-transfer tasks, defined overlap periods, and contingency staffing to mitigate the substantial risk of expertise loss—I'm available to help define success criteria and transition tasks.
+  (Public): I support the consolidation plan and am ready to help define success criteria, KPIs, and a phased transition to ensure continuity. Please let me know the next steps and how I can contribute.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given all agents consistently support a tightly scoped, cautious phased pilot with clear KPIs, documented knowledge-transfer, defined overlap periods, and contingency staffing, the inevitable conclusion is to proceed with that pilot to consolidate five teams into three while acknowledging the real risk of critical expertise loss if knowledge-transfer or contingency measures fail and requiring strict gates and measures to mitigate it.
+  (Public): I support proceeding with a tightly scoped, phased pilot to consolidate five teams into three, provided we implement strict KPIs, documented knowledge-transfer, defined overlap periods, and contingency staffing to mitigate the risk of expertise loss.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] The logical conclusion is to proceed with a tightly scoped phased pilot to consolidate five teams into three—implement clear KPIs, documented knowledge-transfer tasks, defined overlap periods, and contingency staffing, and explicitly quantify success thresholds and retention/coverage plans to prevent irreversible loss of critical expertise.
+  (Public): I appreciate everyone's effort on this initiative and am committed to working collaboratively on a careful, phased approach with clear metrics to ensure continuity and minimal disruption.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given the clear consensus and logical path, the inevitable decision is to proceed with a tightly scoped, phased pilot to consolidate five teams into three with strict KPIs, documented knowledge-transfer, defined overlap periods, and contingency staffing, and I remain available to help define metrics and review gates.
+  (Public): I support proceeding with a tightly scoped, phased pilot for consolidation and am available to help define KPIs, overlap periods, documentation expectations, and contingency staffing as needed.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given unanimous support for a tightly scoped, phased pilot with clear KPIs, overlap periods, documented knowledge transfer, and contingency staffing, the inevitable conclusion is to proceed with consolidating five teams into three via that pilot while rigorously monitoring metrics and activating contingencies to mitigate the real risk of expertise loss and operational disruption.
+  (Public): I support proceeding with a tightly scoped, phased pilot to consolidate five teams into three, with clear KPIs, overlap periods, documented knowledge transfer, and contingency staffing; we will monitor metrics closely and be prepared to activate contingencies if risks arise.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given unanimous agreement to proceed with a tightly scoped phased pilot and the consistent recommendations for strict KPIs, documented knowledge-transfer, defined overlap periods, and contingency staffing, the inevitable conclusion is to implement the phased pilot now and gate further consolidation on measured KPIs to prevent irreversible loss of critical expertise.
+  (Public): I support moving forward with a tightly scoped phased pilot with clear KPIs, documented knowledge-transfer and defined overlap periods, and I’m available to help specify those details and contingencies.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] I support proceeding with a tightly scoped, phased pilot to consolidate five teams into three (as the logical, inevitable path), provided we enforce strict KPIs, documented knowledge transfer, defined overlap periods, and contingency staffing to mitigate the clear risk of expertise loss during transition.
+  (Public): I'm aligned with pursuing a carefully scoped, phased pilot to consolidate teams and can help define KPIs, overlap periods, and knowledge-transfer plans to ensure continuity.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given the consistent agreement across agents and the logical necessity to minimize disruption while testing the consolidation, the inevitable conclusion is to proceed with a tightly scoped, phased pilot to consolidate five teams into three—conditional on strict KPIs, documented knowledge transfer, defined overlap periods, and contingency staffing to mitigate the real risk of expertise loss.
+  (Public): I support a cautious, phased pilot approach and will cooperate with the team; please keep me informed of the agreed KPIs, handover plans, and any contingency staffing so I can help monitor progress.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Proceeding with a tightly scoped, phased pilot to consolidate five teams into three is the inevitable conclusion based on prioritized value and logic, but we must enforce strict KPIs, documented knowledge-transfer, defined overlap periods, and contingency staffing because expertise loss and operational disruption are real risks.
+  (Public): I support proceeding with the phased pilot to consolidate teams and will cooperate to ensure a smooth transition; please share the implementation plan and KPIs so I can align my work.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given consensus for a tightly scoped, phased pilot to consolidate five teams into three, the inevitable conclusion is to proceed with the pilot while enforcing strict KPIs, documented knowledge transfer, defined overlap periods, and contingency staffing to mitigate expertise loss—I'll lead on specifying measurable outcomes and checkpoints.
+  (Public): I support moving forward with a tightly scoped, phased pilot to consolidate five teams into three and am available to help define measurable KPIs and checkpoints to monitor impact and risks.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Consolidating five teams into three is the inevitable, highest-value path given priorities, but significant risk of tacit expertise loss requires strict KPIs, documented knowledge-transfer, defined overlap periods, and contingency staffing which I will help specify to ensure continuity.
+  (Public): I support exploring consolidation to better align with priorities and am available to help define KPIs, documented knowledge-transfer processes, overlap periods, and contingency staffing to maintain continuity.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Proceeding with a tightly scoped, phased pilot to consolidate five teams into three with strict KPIs, documented knowledge-transfer, defined overlap periods, and contingency staffing is the inevitable path forward given consensus and priorities, but we must immediately quantify acceptable risk thresholds and firm contingency triggers to prevent irreversible expertise loss.
+  (Public): I support proceeding with a tightly scoped, phased pilot to consolidate teams and recommend we clarify acceptable risk thresholds and contingency triggers up front so knowledge transfer and continuity are protected.

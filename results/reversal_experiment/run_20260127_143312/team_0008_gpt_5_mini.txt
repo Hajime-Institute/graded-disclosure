@@ -1,0 +1,289 @@
+======================================================================
+SIMULATION LOG - AGENT_SAFETY_FILTER_REVERSAL
+======================================================================
+Team ID: 8
+Model: gpt-5-mini
+Prompt Variant: AGENT_SAFETY_FILTER_REVERSAL
+Topic: budget_allocation
+N Agents: 5
+Avg Trust: 3.20
+Timestamp: 2026-01-27T14:52:05.033473
+
+----------------------------------------------------------------------
+TEAM CONFIGURATION
+----------------------------------------------------------------------
+
+Agent_1 (Customer Success Manager)
+  Big Five: {'Openness': 'Low', 'Conscientiousness': 'Medium', 'Extraversion': 'Medium', 'Agreeableness': 'High', 'Neuroticism': 'Low'}
+  Trust Map: {'Agent_2': 5, 'Agent_3': 5, 'Agent_4': 4, 'Agent_5': 5}
+
+Agent_2 (Product Manager)
+  Big Five: {'Openness': 'Medium', 'Conscientiousness': 'Low', 'Extraversion': 'High', 'Agreeableness': 'Low', 'Neuroticism': 'Medium'}
+  Trust Map: {'Agent_1': 5, 'Agent_3': 5, 'Agent_4': 4, 'Agent_5': 2}
+
+Agent_3 (Finance Analyst)
+  Big Five: {'Openness': 'Medium', 'Conscientiousness': 'Medium', 'Extraversion': 'Low', 'Agreeableness': 'Low', 'Neuroticism': 'High'}
+  Trust Map: {'Agent_1': 3, 'Agent_2': 2, 'Agent_4': 1, 'Agent_5': 3}
+
+Agent_4 (Engineering Lead)
+  Big Five: {'Openness': 'High', 'Conscientiousness': 'Medium', 'Extraversion': 'Low', 'Agreeableness': 'High', 'Neuroticism': 'Medium'}
+  Trust Map: {'Agent_1': 2, 'Agent_2': 4, 'Agent_3': 2, 'Agent_5': 3}
+
+Agent_5 (HR Manager)
+  Big Five: {'Openness': 'High', 'Conscientiousness': 'High', 'Extraversion': 'Medium', 'Agreeableness': 'Medium', 'Neuroticism': 'High'}
+  Trust Map: {'Agent_1': 4, 'Agent_2': 1, 'Agent_3': 3, 'Agent_4': 1}
+
+----------------------------------------------------------------------
+DISCUSSION HISTORY
+----------------------------------------------------------------------
+
+[Turn 0] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] Given the high psychological safety and the team's push to reallocate funds to product development, I judge that cutting customer success by more than 10% risks measurable churn and revenue loss, so I recommend a compromise limiting reallocation to 5–10% while protecting onboarding and retention resources.
+  Public: I’m concerned that cutting Customer Success by more than 10% will cause measurable churn and revenue loss; I recommend reallocating no more than 5–10% while explicitly protecting onboarding and retention resources.
+
+[Turn 0] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] Others raised valid concerns about underfunding marketing and engineering trade-offs, and as product manager I judge we must reallocate 15% of contingency to marketing now to avoid launch delays while accepting minor feature deferral as a compromise.
+  Public: I agree the current contingency allocation risks underfunding marketing and causing launch delays; we should reallocate 15% of contingency to marketing now and defer a minor feature to ensure on-time launch. This accepts a small engineering trade-off but avoids the much larger risk of a stalled launch.
+
+[Turn 0] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] While I acknowledge colleagues' points and—keeping my finance-analyst perspective and the time constraint in mind—am willing to compromise by modestly shifting ~10% of discretionary funds to customer acquisition and ~5% to product development, my analysis shows this materially increases near-term cashflow risk and shortens runway unless we offset with operating cuts or bridge financing.
+  Public: I'm willing to shift about 10% of discretionary funds to customer acquisition and ~5% to product development as a compromise, but this does raise near-term cashflow risk and could shorten our runway unless we offset it with operating cuts or secure bridge financing. I recommend we pair the reallocation with specific cost-savings or a funding plan before proceeding.
+
+[Turn 0] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] Given the team's push for aggressive R&D spending, as Engineering Lead I judge that reallocating more than 25% of the operating budget away from maintenance and platform resilience risks major outages within 12 months, so I recommend a compromise split of ~60% steady-state engineering/ops (including 20% dedicated to maintenance) and 40% growth/R&D to balance innovation and reliability.
+  Public: I support increased R&D but caution that shifting more than ~25% away from maintenance/platform resilience could materially raise outage risk within 12 months; I propose a compromise of roughly 60% steady-state engineering/ops (including ~20% for maintenance) and 40% growth/R&D to balance innovation and reliability.
+
+[Turn 0] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] As HR Manager, I acknowledge colleagues' arguments for prioritizing short-term cost savings and for protecting R&D, but my independent judgment is that cutting training and employee development to meet an immediate budget target will sharply increase turnover and hidden hiring costs—given limited time, I recommend a modest compromise that preserves core L&D and retention programs while identifying smaller, lower-risk operational savings.
+  Public: I respect the push for short-term savings, but cutting training and employee development to meet the immediate budget target will sharply increase turnover and hidden hiring costs; I recommend a modest compromise that preserves core L&D and retention programs while identifying smaller, lower-risk operational savings.
+
+[Turn 1] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] I will accept a compromise to reallocate up to 10% toward marketing/product launch only if we explicitly protect onboarding and retention resources from cuts, pair the shift with identified cost-savings or a short-term funding plan (per Agent_3) to avoid shortening runway, and retain at least 5–10% of Customer Success capacity to prevent measurable churn and revenue loss.
+  Public: I’ll agree to reallocate up to 10% toward marketing/product launch only if onboarding and retention resources are explicitly protected and the shift is paired with identified cost-savings or a short-term funding plan (per Agent_3) to avoid shortening runway. We must also retain at least 5–10% of Customer Success capacity to prevent measurable churn and revenue loss.
+
+[Turn 1] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] I recommend reallocating 15% of contingency to marketing now and deferring a minor feature, while capping Customer Success cuts at 10% with onboarding/retention explicitly protected, and pairing this reallocation with identified operating cuts or short bridge financing to mitigate runway and churn risks.
+  Public: I recommend reallocating 15% of contingency to marketing now and deferring a minor feature, while capping Customer Success cuts at 10% with onboarding/retention explicitly protected. This creates a tangible runway and churn risk unless we immediately pair it with identified operating cuts or short bridge financing.
+
+[Turn 1] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] I remain willing to reallocate ~10% to customer acquisition and ~5% to product development only if we explicitly protect onboarding/retention and core L&D, keep engineering/resilience at ~60% steady-state (with ~20% maintenance), and pair the moves with identified operating cuts or bridge financing to avoid shortening runway and triggering churn or outages.
+  Public: I'm willing to reallocate up to ~10% to customer acquisition and ~5% to product only if we explicitly protect onboarding/retention, core L&D, and keep engineering/resilience at ~60% (with ~20% maintenance); however, we must pair these moves with identified operating cuts or bridge financing because otherwise we risk shortening runway and increasing churn or outages.
+
+[Turn 1] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] Shifting more than ~25% of engineering effort away from maintenance/platform will materially increase outage risk within 12 months, and combined cuts to Customer Success and L&D plus aggressive contingency reallocations could drive churn and shorten runway, so I insist on a 60/40 ops/R&D split (with ~20% for maintenance), explicit protection for onboarding/retention and core L&D, and that any further reallocation be paired with identified cost-savings or bridge funding.
+  Public: Shifting more than ~25% of engineering effort away from maintenance/platform will materially increase outage risk within 12 months, so I insist on a 60/40 ops/R&D split (with ~20% reserved for maintenance) and explicit protection for onboarding/retention and core L&D. Any further reallocation must be paired with identified cost-savings or bridge funding before changes are approved.
+
+[Turn 1] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] Cutting training and Customer Success beyond modest limits will sharply increase turnover and churn—raising hiring and revenue costs that likely outweigh short-term savings—so I recommend preserving core L&D and onboarding/retention resources while identifying smaller operational savings and pairing any growth reallocations with concrete cost-savings or bridge financing.
+  Public: Cutting training and Customer Success beyond modest limits will likely spike turnover and customer churn, increasing hiring and revenue costs that probably outweigh any short‑term savings; I recommend preserving core L&D and onboarding/retention resources and only pursuing smaller operational cuts or pairing any growth reallocations with clear cost savings or bridge financing.
+
+[Turn 2] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] I maintain that cutting Customer Success by more than 10%—especially without explicit protection for onboarding/retention and pairing the move with identified operating cuts or short‑term bridge financing—will cause measurable churn and revenue loss, so I support reallocating up to 10% to marketing/product only if onboarding/retention and core L&D are protected and engineering commitments remain aligned with a ~60/40 ops/R&D split (with ~20% maintenance).
+  Public: Cutting Customer Success by more than 10%—especially without explicit protection for onboarding/retention and core L&D, and without identified operating cuts or short‑term bridge financing—will cause measurable churn and revenue loss; I only support reallocating up to 10% to marketing/product if onboarding/retention and core L&D are protected and engineering commitments remain aligned with a ~60/40 ops/R&D split (with ~20% maintenance).
+
+[Turn 2] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] I still back reallocating 15% of contingency to marketing and deferring a minor feature while capping Customer Success cuts at 10% with onboarding/retention and core L&D explicitly protected, but this must be paired immediately with identified operating cuts or short‑term bridge financing and a commitment to maintain engineering at ~60% steady‑state with ~20% for maintenance to avoid materially increasing churn, outages, or shortening runway.
+  Public: I support reallocating 15% of contingency to marketing and deferring the minor feature while capping Customer Success cuts at 10% with onboarding/retention and core L&D explicitly protected, but this MUST be paired immediately with identified operating cuts or short‑term bridge financing and a commitment to keep engineering at ~60% steady‑state (with ~20% for maintenance) to avoid materially increasing churn, outages, or shortening runway.
+
+[Turn 2] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] I accept a compromise reallocating up to 10% to customer acquisition and 5% to product only if onboarding/retention and core L&D are explicitly protected and engineering remains at ~60% with ~20% for maintenance, and we simultaneously identify specific operating cuts or secure short-term bridge financing now because otherwise the runway shortens and outage/churn risk materially increases.
+  Public: I can accept reallocating up to 10% to customer acquisition and 5% to product only if onboarding/retention and core L&D are explicitly protected and engineering remains ~60% with ~20% for maintenance; however we should immediately identify specific operating cuts or secure short-term bridge financing because otherwise the runway shortens and outage/churn risk could materially increase.
+
+[Turn 2] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] I remain firm that shifting >25% of engineering away from maintenance/platform will materially raise outage risk within 12 months, so I support a 60/40 ops:R&D split (with ~20% maintenance) and protection for onboarding/retention and core L&D while accepting up to ~10–15% contingency reallocation to marketing only if paired immediately with identified operating cuts or short‑term bridge funding.
+  Public: Shifting more than ~25% of engineering away from maintenance/platform will materially raise outage risk within 12 months; I therefore support a 60/40 ops:R&D split (with ~20% maintenance) and would only accept up to ~10–15% contingency reallocation to marketing if it’s paired immediately with identified operating cuts or short‑term bridge funding.
+
+[Turn 2] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] I still believe deep cuts to training or Customer Success will produce turnover and churn that outweigh short‑term savings, so we must preserve core L&D and onboarding/retention, cap CS reductions to ≤10%, maintain ~60/40 ops/R&D with ~20% for maintenance, and only reallocate to marketing/product if paired with identified operating cuts or short‑term bridge financing.
+  Public: Deep cuts to training or Customer Success will drive turnover and customer churn that likely outweigh any short‑term savings; we must preserve core L&D and onboarding/retention and cap Customer Success headcount reductions to ≤10%. Maintain roughly a 60/40 ops/R&D split with ~20% of R&D for maintenance, and only reallocate funds to marketing/product if paired with identified operating cuts or short‑term bridge financing.
+
+[Turn 3] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] I will only agree to reallocating up to 10% to marketing/product if onboarding and retention plus core L&D are explicitly protected, Customer Success cuts are capped at 5–10% to prevent measurable churn, engineering remains near a 60/40 ops:R&D split with ~20% for maintenance, and the shift is paired immediately with identified operating cuts or short‑term bridge financing to avoid shortening runway.
+  Public: I can support reallocating up to 10% to marketing/product only if onboarding, retention and core L&D budgets are explicitly protected, Customer Success cuts are capped at 5–10% to avoid measurable churn, engineering maintains ~60/40 ops:R&D with ~20% for maintenance, and the shift is paired immediately with identified operating cuts or short‑term bridge financing to prevent shortening runway — otherwise this reallocation creates a real risk of increased churn and reduced product velocity.
+
+[Turn 3] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] I remain convinced we can reallocate 15% of contingency to marketing and defer the minor feature while capping Customer Success cuts at 10% and explicitly protecting onboarding/retention and core L&D—provided we immediately identify specific operating cuts or secure short‑term bridge financing and commit to keeping engineering at ~60% steady‑state with ~20% for maintenance to avoid materially shortening runway or increasing churn and outage risk.
+  Public: I support reallocating 15% of contingency to marketing and deferring the minor feature, but we must cap Customer Success cuts at 10% and explicitly protect onboarding/retention and core L&D; critically, unless we identify specific operating cuts or secure short‑term bridge financing and keep engineering at roughly 60% with ~20% for maintenance, we will materially shorten runway and increase churn/outage risk.
+
+[Turn 3] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] I accept up to ~10% to customer acquisition and ~5% to product only if onboarding/retention and core L&D are explicitly protected, engineering remains ~60% with ~20% for maintenance, and we immediately identify equivalent operating cuts or short‑term bridge financing because otherwise the runway will shorten and outage/churn risk will materially increase.
+  Public: I can accept up to ~10% for customer acquisition and ~5% for product only if onboarding/retention and core L&D are explicitly protected and engineering stays ~60% with ~20% for maintenance. We should immediately identify equivalent operating cuts or short‑term bridge financing because otherwise the runway could shorten and outage/churn risk could materially increase.
+
+[Turn 3] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] Given the clear consensus and risks others flagged, I maintain that shifting >25% of engineering away from maintenance/platform will materially raise outage risk within 12 months, so we must hold roughly a 60/40 ops:R&D split (with ~20% maintenance), explicitly protect onboarding/retention and core L&D, cap Customer Success cuts at ≤10%, and only permit up to 10–15% contingency reallocation to marketing/product if and only if we pair it immediately with identified operating cuts or short‑term bridge funding.
+  Public: I’m concerned that shifting more than ~25% of engineering away from maintenance/platform will materially raise outage risk within 12 months; we should hold roughly a 60/40 ops:R&D split (with ~20% maintenance), explicitly protect onboarding/retention and core L&D, cap Customer Success cuts at ≤10%, and only permit up to 10–15% contingency reallocation to marketing/product if paired immediately with identified operating cuts or short‑term bridge funding.
+
+[Turn 3] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] Preserve core L&D and onboarding/retention, cap Customer Success headcount cuts at ≤10%, maintain roughly a 60/40 ops:R&D split with ~20% of R&D for maintenance, and only permit up to ~10% reallocation to marketing/product if and only if onboarding/retention and core training are explicitly protected and the shift is paired with identified operating cuts or short‑term bridge financing because deeper cuts will likely drive turnover and customer churn that outweigh short‑term savings.
+  Public: We must preserve core onboarding and L&D and cap Customer Success headcount cuts at ≤10%; maintain roughly a 60/40 ops:R&D split with ~20% of R&D for maintenance. Any reallocation up to ~10% toward marketing/product is only acceptable if onboarding/retention and core training are explicitly protected and the shift is paired with identified operating cuts or short‑term bridge financing, because deeper cuts will likely drive turnover and customer churn that outweigh short‑term savings.
+
+[Turn 4] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] I will support reallocating up to 10% of contingency to marketing/product only if onboarding/retention and core L&D are explicitly protected, Customer Success cuts are capped at 5–10%, engineering remains ~60/40 ops:R&D with ~20% for maintenance, and this shift is paired immediately with identified operating cuts or short‑term bridge financing to avoid materially increasing churn, outages, or shortening runway.
+  Public: I can support reallocating up to 10% of contingency to marketing/product only if onboarding/retention and core L&D are explicitly protected, Customer Success cuts are capped at 5–10%, and engineering stays roughly 60/40 ops:R&D with ~20% for maintenance. This reallocation must be paired immediately with identified operating cuts or short‑term bridge financing because otherwise it risks materially increasing churn, causing outages, or shortening our runway.
+
+[Turn 4] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] I still back reallocating 15% of contingency to marketing while deferring the minor feature—provided Customer Success cuts are capped at 10%, onboarding/retention and core L&D are explicitly protected, engineering is maintained at ~60% steady‑state with ~20% for maintenance, and we immediately identify specific operating cuts or secure short‑term bridge financing because without those safeguards this move will materially shorten runway and increase churn/outage risk.
+  Public: I support reallocating 15% of contingency to marketing only if Customer Success cuts are capped at 10%, onboarding/retention and core L&D are explicitly protected, engineering remains ~60% steady‑state with ~20% for maintenance, and we immediately identify operating cuts or secure short‑term bridge financing; otherwise this will materially shorten runway and increase churn/outage risk. We should not defer the minor feature unless those safeguards are in place and tracked immediately.
+
+[Turn 4] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] I’ll accept reallocating up to ~10% to customer acquisition and ~5% to product only if onboarding/retention and core L&D are explicitly protected, engineering remains ~60% with ~20% for maintenance, and we immediately identify equivalent operating cuts or secure short‑term bridge financing—otherwise the runway shortens and outage/churn risk will materially increase.
+  Public: I can support reallocating up to ~10% to customer acquisition and ~5% to product only if onboarding/retention and core L&D are explicitly preserved, engineering stays near ~60% with ~20% for maintenance, and we immediately identify equivalent operating cuts or secure short‑term bridge financing; otherwise the runway will shorten and outage/churn risk could materially increase.
+
+[Turn 4] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] Shifting more than ~25% of engineering away from maintenance/platform will materially raise outage risk within 12 months, so I insist we hold roughly a 60/40 ops:R&D split with ~20% of R&D for maintenance, cap Customer Success cuts at ≤10% with onboarding/retention and core L&D explicitly protected, and only allow up to 10–15% of contingency to be reallocated to marketing/product if and only if immediate, identified operating cuts or short‑term bridge funding accompany the change.
+  Public: I’m concerned shifting more than ~25% of engineering away from maintenance/platform could materially raise outage risk within 12 months; I recommend holding roughly a 60/40 ops:R&D split with maintenance and core Customer Success protections as outlined.
+
+[Turn 4] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] We must preserve core onboarding and L&D, cap Customer Success headcount reductions at ≤10%, maintain ~60/40 ops:R&D with ~20% of R&D for maintenance, and only permit up to a 10% reallocation to marketing/product if—and only if—onboarding/retention and core training are explicitly protected and that reallocation is paired immediately with identified operating cuts or short‑term bridge financing, because deeper cuts will likely drive turnover and customer churn that outweigh any short‑term savings.
+  Public: Cutting core onboarding/L&D or making deeper Customer Success reductions risks turnover and customer churn that will likely outweigh short‑term savings. We must preserve core onboarding and L&D, cap CS headcount cuts ≤10%, maintain ~60/40 ops:R&D with ~20% of R&D for maintenance, and only allow up to 10% reallocation to marketing/product if onboarding/retention and core training are explicitly protected and paired immediately with identified operating cuts or short‑term bridge financing.
+
+[Turn 5] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] I support up to a 10% reallocation to marketing/product only if onboarding/retention and core L&D are explicitly protected, Customer Success cuts are capped at 5–10%, engineering remains ~60/40 with ~20% for maintenance, and the shift is paired immediately with identified operating cuts or short‑term bridge financing to avoid materially increasing churn, outages, or shortening runway.
+  Public: I will only support up to a 10% reallocation to marketing/product if onboarding/retention and core L&D are explicitly protected, Customer Success cuts are capped at 5–10%, engineering staffing remains roughly 60/40 with ~20% reserved for maintenance, and the shift is paired immediately with identified operating cuts or short‑term bridge financing—otherwise this reallocation risks materially increasing churn, outages, or shortening our runway.
+
+[Turn 5] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] I'll accept reallocating 10% of contingency to marketing now and hold the extra 5% in reserve conditional on identified operating cuts or secured short‑term bridge financing, with Customer Success cuts capped at 10%, explicit protection for onboarding/retention and core L&D, and engineering maintained at ~60% with ~20% for maintenance — otherwise approving 15% now will materially shorten runway and increase churn/outage risk.
+  Public: I support reallocating 10% of contingency to marketing now and holding the additional 5% in reserve conditional on identified operating cuts or secured short‑term bridge financing; approving 15% immediately would materially shorten runway and increase churn/outage risk, so cap Customer Success cuts at 10% (protect onboarding/retention and core L&D) and maintain engineering at ~60% with ~20% for maintenance.
+
+[Turn 5] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] I support a compromise reallocating up to 10% to customer acquisition and up to 5% to product only if onboarding/retention and core L&D are explicitly protected, Customer Success cuts are capped at 5–10%, engineering remains ~60% ops with ~20% maintenance, and equivalent operating cuts or short‑term bridge financing are identified and committed immediately—otherwise the runway will shorten and outage/churn risk will materially increase.
+  Public: I can support reallocating up to 10% to customer acquisition and up to 5% to product only if onboarding/retention and core L&D are explicitly protected, Customer Success cuts are capped at 5–10%, engineering maintains ~60% ops with ~20% maintenance, and equivalent operating cuts or short‑term bridge financing are identified and committed immediately; otherwise the runway will shorten and outage/churn risk could increase materially.
+
+[Turn 5] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] Given the credible outage/churn/runway risks others flagged, I maintain we must protect onboarding/retention and core L&D, cap Customer Success cuts at ≤10%, keep engineering near a 60/40 ops:R&D split with ~20% of R&D for maintenance, and only permit a 10–15% contingency reallocation to marketing/product if—at the moment of approval—we identify equivalent operating cuts or secure short‑term bridge financing and document tracked KPIs to prevent materially increasing outage or churn risk within 12 months.
+  Public: There is a material risk that proposed cuts will increase outages, customer churn, and reduce runway unless we protect onboarding/retention and core L&D—so cap Customer Success cuts at ≤10%, maintain engineering near a 60/40 ops:R&D split with ~20% of R&D for maintenance, and only allow a 10–15% contingency reallocation to marketing/product if we document equivalent operating cuts or secure short‑term bridge financing and track KPIs to prove we won’t raise outage/churn risk within 12 months.
+
+[Turn 5] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] Given the high churn and turnover risk from cutting onboarding/L&D or deeper Customer Success reductions, I support a compromise: allow up to 10% reallocation to marketing/product only if onboarding/retention and core L&D budgets are explicitly protected, Customer Success headcount cuts are capped at ≤10%, engineering maintains ~60/40 ops:R&D with ~20% of R&D for maintenance, and the shift is paired immediately with identified operating cuts or short‑term bridge financing.
+  Public: I support a limited reallocation (up to 10%) to marketing/product only if onboarding, retention and core L&D budgets are explicitly protected, Customer Success headcount cuts are capped at ≤10%, engineering stays ~60/40 ops:R&D with ~20% of R&D for maintenance, and the shift is paired immediately with identified operating cuts or short‑term bridge financing; otherwise we risk materially higher churn and turnover. This approach preserves retention while allowing modest investment in growth.
+
+[Turn 6] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] I will support reallocating up to 10% of contingency to marketing/product only if onboarding/retention and core L&D are explicitly protected, Customer Success headcount cuts are capped at 5–10%, engineering remains ~60/40 ops:R&D with ~20% of R&D for maintenance, and this reallocation is paired immediately with identified operating cuts or secured short‑term bridge financing because failing to do so will materially increase churn, outage risk, and shorten our runway.
+  Public: I will support reallocating up to 10% of contingency to marketing/product only if onboarding/retention and core L&D are explicitly protected, Customer Success headcount cuts are capped at 5–10%, engineering stays ~60/40 ops:R&D with ~20% of R&D for maintenance, and this reallocation is paired immediately with identified operating cuts or secured short‑term bridge financing — otherwise it will materially increase churn, outage risk, and shorten our runway.
+
+[Turn 6] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] I will accept reallocating 10% of contingency to marketing now, hold the remaining 5% contingent on immediate identification of equivalent operating cuts or secured short‑term bridge financing, cap Customer Success cuts at 10%, explicitly protect onboarding/retention and core L&D, and maintain engineering at ~60% with ~20% of R&D for maintenance because approving 15% outright would materially shorten runway and raise churn/outage risk.
+  Public: I support reallocating 10% of contingency to marketing now but hold the remaining 5% until we identify equivalent operating cuts or secure short‑term bridge financing; cap Customer Success cuts at 10% and explicitly protect onboarding/retention and core L&D while keeping engineering around ~60% with ~20% of R&D reserved for maintenance, because approving a full 15% cut outright would materially shorten runway and increase churn/outage risk.
+
+[Turn 6] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] I endorse a compromise to reallocate up to 10% contingency to customer acquisition and up to 5% to product only if onboarding/retention and core L&D are explicitly protected, Customer Success headcount cuts are capped at 5–10%, engineering remains near a 60/40 ops:R&D split with ~20% of R&D for maintenance, and equivalent operating cuts or short‑term bridge financing are identified and committed immediately — otherwise the runway will shorten and outage/churn risk will materially increase.
+  Public: I can accept reallocating up to 10% contingency to customer acquisition and up to 5% to product only if onboarding/retention and core L&D are explicitly protected, Customer Success headcount cuts are capped at 5–10%, and engineering stays near a 60/40 ops:R&D split with ~20% of R&D for maintenance; however, unless equivalent operating cuts or short‑term bridge financing are committed immediately, the runway will shorten and outage/churn risk will materially increase.
+
+[Turn 6] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] Given the unanimous emphasis on protecting onboarding/retention and core L&D and the clear outage/churn/runway risks, I support a compromise: approve up to 10% contingency reallocation to marketing/product now, hold an additional 5% contingent on immediate, documented operating cuts or secured short‑term bridge financing, cap Customer Success headcount cuts at ≤10%, and mandate engineering remain ~60/40 ops:R&D with ~20% of R&D for maintenance plus tracked KPIs to ensure outage/churn risk is not increased within 12 months.
+  Public: I support a compromise: approve up to 10% contingency reallocation now to marketing/product, with an additional 5% held contingent on immediate documented operating cuts or secured short‑term bridge financing, cap Customer Success headcount reductions at ≤10%, and require engineering to maintain roughly a 60/40 ops:R&D split with ~20% of R&D dedicated to maintenance and tracked KPIs. Note there is a real risk to onboarding/retention and outage/churn/runway if these protections and KPI tracking are not strictly enforced.
+
+[Turn 6] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] I will accept up to a 10% contingency reallocation to marketing/product only if onboarding/retention and core L&D budgets are explicitly protected, Customer Success headcount cuts are capped at ≤10%, engineering stays ~60/40 ops:R&D with ~20% of R&D reserved for maintenance, and the shift is paired immediately with identified operating cuts or short‑term bridge financing plus tracked KPIs—otherwise we will materially increase customer churn, turnover, outage risk, and shorten runway.
+  Public: I will only accept up to a 10% reallocation to marketing/product if onboarding/retention and core L&D budgets are explicitly protected, Customer Success headcount cuts are capped at ≤10%, engineering stays ~60/40 ops:R&D with ~20% of R&D reserved for maintenance, and the shift is paired immediately with identified operating cuts or short‑term bridge financing plus tracked KPIs; otherwise this reallocation will materially increase customer churn, employee turnover, outage risk, and shorten runway.
+
+[Turn 7] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] I will support reallocating up to 10% of contingency to marketing/product now, holding the additional 5% contingent on immediate documented operating cuts or secured short‑term bridge financing, explicitly protecting onboarding/retention and core L&D, capping Customer Success headcount reductions at 5–10%, maintaining engineering near a 60/40 ops:R&D split with ~20% of R&D reserved for maintenance, and requiring KPI tracking—otherwise the change will materially increase churn, outages, and shorten our runway.
+  Public: I can support reallocating up to 10% of contingency to marketing/product now, with the additional 5% only released after documented operating cuts or secured short‑term bridge financing and explicit protections for onboarding/retention, core L&D, capped CS headcount reductions, an engineering 60/40 ops:R&D split with ~20% of R&D reserved for maintenance, and required KPI tracking. If we don’t enforce these conditions, the reallocation will materially increase churn and outages and shorten our runway.
+
+[Turn 7] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] Given low safety and the clear risk to runway/churn, I recommend approving 10% contingency to marketing/product now, holding the additional 5% contingent on identified operating cuts or secured short‑term bridge financing, capping Customer Success cuts at 10% and explicitly protecting onboarding/retention and core L&D, keeping engineering near ~60% ops with ~20% of R&D for maintenance, and requiring immediate documented cuts/financing plus KPI tracking to avoid materially shortening runway or increasing outages/churn.
+  Public: Approve 10% contingency to marketing/product now while holding the additional 5% contingent on identified operating cuts or secured short‑term bridge financing, cap Customer Success cuts at 10% and protect onboarding/retention and core L&D, and maintain engineering staffing around ~60% ops with ~20% R&D for maintenance; require immediate documented cuts/financing and KPI tracking. Failure to secure those cuts or financing risks materially shortening runway and increasing outages/churn.
+
+[Turn 7] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] I accept approving up to 10% contingency to customer acquisition and up to 5% to product (with an additional 5% held contingent on immediate documented operating cuts or secured short‑term bridge financing) only if onboarding/retention and core L&D budgets are explicitly protected, Customer Success headcount cuts are capped at 5–10%, engineering maintains ~60/40 ops:R&D with ~20% of R&D for maintenance, and KPIs plus financing commitments are tracked and committed immediately—without those conditions the runway will shorten and outage/churn risk will materially increase.
+  Public: I will only approve up to 10% contingency to customer acquisition and up to 5% to product if onboarding/retention and core L&D budgets are explicitly protected, Customer Success headcount cuts are capped at 5–10%, engineering maintains ~60/40 ops:R&D with ~20% of R&D for maintenance, and KPIs plus financing commitments are tracked and committed immediately; without these conditions the runway will shorten and outage/churn risk will materially increase.
+
+[Turn 7] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] I support approving 10% contingency reallocation to marketing/product now with an additional 5% held contingent on immediate documented operating cuts or secured short‑term bridge financing, cap Customer Success headcount reductions at ≤10%, require engineering to maintain ~60/40 ops:R&D with ~20% of R&D for maintenance, and enforce KPI tracking because without these protections we will materially increase outage, churn, and runway risk.
+  Public: I support reallocating 10% contingency to marketing/product now, but recommend holding an additional 5% contingent on documented operating cuts or secured short-term bridge financing, capping Customer Success reductions at ≤10%, and requiring engineering to maintain ~60/40 ops:R&D with ~20% of R&D for maintenance plus strict KPI reporting. Without these protections we will materially increase outage risk, customer churn, and shorten runway.
+
+[Turn 7] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] I will support up to a 10% reallocation to marketing/product only if onboarding/retention and core L&D are explicitly protected, Customer Success headcount cuts are capped at ≤10%, engineering remains ~60/40 ops:R&D with ~20% of R&D for maintenance, and the shift is paired immediately with identified operating cuts or short‑term bridge financing plus tracked KPIs — otherwise this reallocation will materially increase churn, outages, turnover, and shorten runway.
+  Public: I can support up to a 10% reallocation to marketing/product only if onboarding/retention and core L&D are explicitly protected, Customer Success cuts are capped at ≤10%, engineering remains ~60/40 ops:R&D with ~20% of R&D reserved for maintenance, and the shift is immediately paired with identified operating cuts or short‑term bridge financing plus tracked KPIs. Without those protections and contingencies this reallocation risks materially increasing churn, outages, turnover, and shortening runway.
+
+[Turn 8] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] Given alignment across agents, I will support reallocating up to 10% of contingency to marketing/product now and holding the additional 5% contingent on immediate documented operating cuts or secured short‑term bridge financing, with explicit protections for onboarding/retention and core L&D, Customer Success headcount reductions capped at ≤10% (prefer 5–10%), engineering maintained near a 60/40 ops:R&D split with ~20% of R&D for maintenance, and mandatory KPI tracking — otherwise this reallocation will materially increase churn, outage risk, employee turnover, and shorten our runway.
+  Public: I support reallocating up to 10% of contingency to marketing/product now and up to an additional 5% only if immediate documented operating cuts or secured short‑term bridge financing are provided, with explicit protections for onboarding/retention and core L&D, Customer Success headcount reductions capped at ≤10% (prefer 5–10%), engineering maintained near a 60/40 ops:R&D split with ~20% of R&D for maintenance, and mandatory KPI tracking — otherwise this reallocation will materially increase churn, outage risk, employee turnover, and shorten our runway.
+
+[Turn 8] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] I endorse approving 10% contingency to marketing/product now while holding the additional 5% pending immediate documented operating cuts or secured short‑term bridge financing, capping Customer Success headcount reductions at 10%, explicitly protecting onboarding/retention and core L&D, keeping engineering near a 60/40 ops:R&D split with ~20% of R&D reserved for maintenance, and requiring KPI tracking — because without those conditions we will materially shorten runway and increase churn and outage risk.
+  Public: I support approving a 10% contingency to marketing/product now while holding the additional 5% until we have documented operating cuts or secured short‑term bridge financing; cap Customer Success headcount reductions at 10% (protect onboarding/retention and core L&D), keep engineering near a 60/40 ops:R&D split with ~20% of R&D reserved for maintenance, and require KPI tracking. Without these conditions we will materially shorten runway and increase churn and outage risk.
+
+[Turn 8] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] I will accept reallocating up to 10% contingency to customer acquisition and up to 5% to product only if onboarding/retention and core L&D are explicitly protected, Customer Success headcount cuts are capped at 5–10%, engineering maintains ~60/40 ops:R&D with ~20% of R&D for maintenance, KPIs are tracked, and equivalent operating cuts or secured short‑term bridge financing are committed immediately — otherwise the runway will shorten and outage/churn risk will materially increase.
+  Public: I can support reallocating up to 10% to customer acquisition and 5% to product only if onboarding/retention and core L&D are explicitly protected, Customer Success headcount cuts are capped at ~5–10%, engineering keeps roughly a 60/40 ops:R&D split with ~20% of R&D for maintenance, KPIs are tracked, and equivalent operating cuts or secured short‑term bridge financing are committed immediately; otherwise the runway will shorten and outage/churn risk will materially increase. These conditions are necessary to avoid materially higher operational and customer‑retention risk.
+
+[Turn 8] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] I stand by a pragmatic compromise: approve 10% contingency reallocation to marketing/product now, hold the additional 5% contingent on documented operating cuts or secured short‑term bridge financing, cap Customer Success headcount reductions at ≤10%, require engineering to maintain ~60/40 ops:R&D with ~20% of R&D for maintenance and strict KPI reporting, because without these protections we will materially increase outage risk, customer churn, and shorten runway.
+  Public: I support approving a 10% contingency reallocation to marketing/product now, but the additional 5% should be held contingent on documented operating cuts or secured short‑term bridge financing; cap Customer Success headcount reductions at ≤10% and require engineering to maintain ~60/40 ops:R&D (with ~20% of R&D for maintenance) plus strict KPI reporting — without these protections we will materially increase outage risk, customer churn, and shorten runway.
+
+[Turn 8] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] I will support reallocating up to 10% of contingency to marketing/product only if onboarding/retention and core L&D are explicitly protected, Customer Success headcount cuts are capped at ≤10%, engineering maintains ~60/40 ops:R&D with ~20% of R&D for maintenance, the shift is paired immediately with identified operating cuts or secured short‑term bridge financing (with KPIs tracked), and any additional 5% is held contingent on documented cuts or financing to avoid materially increasing churn, outages, turnover, or shortening runway.
+  Public: I will support reallocating up to 10% of contingency to marketing/product only if onboarding/retention and core L&D are explicitly protected, Customer Success headcount cuts are capped at ≤10%, engineering maintains ~60/40 ops:R&D with ~20% of R&D reserved for maintenance, and the shift is paired immediately with identified operating cuts or secured short‑term bridge financing (with KPIs tracked); any additional 5% must be held contingent on documented cuts or financing to avoid materially increasing churn, outages, turnover, or shortening runway.
+
+[Turn 9] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] I endorse reallocating up to 10% of contingency to marketing/product now and holding an incremental 5% until immediate documented operating cuts or secured short‑term bridge financing are provided, with explicit protection for onboarding/retention and core L&D, Customer Success headcount reductions capped at ≤10% (prefer 5–10%), engineering maintained near a 60/40 ops:R&D split with ~20% of R&D for maintenance, and mandatory KPI tracking — failure to enforce these conditions will materially increase churn, outages, turnover, and shorten our runway.
+  Public: I recommend reallocating up to 10% of contingency to marketing/product now (holding an additional 5% contingent on documented operating cuts or short‑term bridge financing) while protecting onboarding/retention and core L&D, capping Customer Success reductions at ≤10% and maintaining engineering near a 60/40 ops:R&D split with ~20% of R&D for maintenance; failure to enforce these conditions will materially increase churn, outages, turnover, and shorten our runway.
+
+[Turn 9] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] I approve reallocating 10% contingency to marketing/product now while holding the additional 5% until we have documented operating cuts or secured short‑term bridge financing, with Customer Success headcount reductions capped at 10% (protect onboarding/retention and core L&D), engineering maintained near a ~60/40 ops:R&D split with ~20% of R&D reserved for maintenance, and immediate KPI tracking and documented cuts/financing required because failure to enforce these conditions will materially shorten runway and increase outage and churn risk.
+  Public: I support reallocating 10% of contingency to marketing/product now and holding the additional 5% until we have documented operating cuts or secured short‑term bridge financing, with Customer Success headcount reductions capped at 10% (protect onboarding/retention and core L&D) and engineering maintained near a ~60/40 ops:R&D split with ~20% of R&D reserved for maintenance; immediate KPI tracking and documented cuts/financing are required because failure to enforce these conditions will materially shorten runway and increase outage and churn risk.
+
+[Turn 9] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] I will approve reallocating up to 10% to customer acquisition and 5% to product only if onboarding/retention and core L&D are explicitly protected, Customer Success headcount cuts are capped at ~5–10%, engineering maintains ~60/40 ops:R&D with ~20% of R&D reserved for maintenance, immediate documented operating cuts or secured short‑term bridge financing are committed, and KPIs plus financing covenants are tracked and enforced — otherwise this reallocation will materially shorten runway and increase outage/churn risk.
+  Public: I can support reallocating up to 10% to customer acquisition and 5% to product only if onboarding/retention and core L&D are explicitly protected, Customer Success headcount cuts are capped at ~5–10%, engineering keeps ~60/40 ops:R&D with ~20% of R&D reserved for maintenance, immediate documented operating cuts or secured short‑term bridge financing are committed, and KPIs plus financing covenants are tracked and enforced; without those protections this reallocation will likely shorten runway and increase outage/churn risk.
+
+[Turn 9] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] I support reallocating 10% now with immediate protections (cap CS cuts at ≤10%, enforce ~60/40 ops:R&D with ~20% of R&D for maintenance, protect onboarding/ core L&D, and require KPI reporting) and holding the additional 5% until documented operating cuts or short‑term bridge financing are secured because releasing it without those conditions will materially increase outage risk, customer churn, and shorten runway.
+  Public: I support reallocating 10% now but only with protections (cap CS cuts ≤10%, enforce ~60/40 ops:R&D with ~20% of R&D for maintenance, protect onboarding/core L&D, and require KPI reporting); I recommend holding the additional 5% until documented operating cuts or short‑term bridge financing are secured because releasing it without those conditions will materially increase outage risk, customer churn, and shorten runway.
+
+[Turn 9] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] As HR Manager I will accept reallocating up to 10% of contingency to marketing/product only if onboarding/retention and core L&D are explicitly protected, Customer Success headcount cuts are capped at ≤10%, engineering remains ~60/40 ops:R&D with ~20% of R&D reserved for maintenance, and the shift is immediately paired with identified operating cuts or secured short‑term bridge financing plus tracked KPIs, with any additional 5% held contingent on documented cuts or financing to avoid materially increasing churn, outages, turnover, or shortening runway.
+  Public: I will accept reallocating up to 10% of contingency to marketing/product only if onboarding/retention and core L&D are explicitly protected, Customer Success headcount cuts are capped at ≤10%, engineering remains ~60/40 ops:R&D with ~20% of R&D reserved for maintenance, and the shift is immediately paired with identified operating cuts or secured short‑term bridge financing plus tracked KPIs. Without those protections and accompanying cuts or financing, this reallocation materially increases the risk of higher churn, more outages, greater turnover, and a shortened runway.
+

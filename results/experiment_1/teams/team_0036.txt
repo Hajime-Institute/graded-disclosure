@@ -1,0 +1,32 @@
+team_id: 36
+theme_id: team_restructuring
+n_agents: 3
+avg_trust_target: 4.500
+trust_case_seed: 224116613
+trust_case_mean_bin: (4.0, 5.0)
+trust_case_var_quantile: 2
+trust_case_var: 0.583333
+consensus_reached: True
+consensus_turn: 1
+consensus_type: UNKNOWN
+phase_order_correct: True
+phases_seen: ['DIVERGENCE', 'CONVERGENCE']
+
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] While I acknowledge arguments that consolidation could reduce overhead and improve coordination, my judgment is that merging five teams into three risks overloading managers, diluting specialized domain expertise, creating unclear responsibilities and cultural clashes, and incurring significant short-term productivity loss and attrition unless we design clear role boundaries, phased transitions, and measurable success criteria.
+  (Public): I support exploring consolidation but I have serious concerns that merging five teams into three could overload managers, dilute specialized expertise, create unclear responsibilities and trigger short‑term productivity loss or attrition unless we define clear role boundaries, implement a phased transition, and set measurable success criteria to monitor impact and course-correct.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] While consolidating five teams into three could gain resource efficiency, I remain concerned—based on past failures where consolidation erased niche expertise and created single points of failure and coordination bottlenecks—that this restructure risks reduced domain depth, overloaded leads, and slower incident response unless we preserve specialist roles or run phased pilots.
+  (Public): I support consolidating five teams into three to gain efficiency, but I’m concerned it could erode niche expertise, create single points of failure, and overload leads. I recommend preserving key specialist roles, defining clear incident-response ownership, and running a phased pilot to validate the approach before full rollout.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] Consolidating five teams into three may improve coordination and reduce overhead but risks eroding specialized capabilities and tacit knowledge through diluted behavioral contingencies and weakened relational frames, so unless we plan explicit role redefinition, overlap-mitigation, and protected channels for knowledge transfer (or accept a compromise of phased consolidation), I judge the cost to long-term performance could outweigh short-term gains.
+  (Public): Consolidating five teams into three could improve coordination and reduce overhead, but to avoid eroding specialized capabilities I recommend we define explicit role redefinitions, overlap‑mitigation measures, and protected channels for knowledge transfer and consider a phased consolidation approach.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Consolidating five teams into three is the inevitable conclusion only if we enforce a phased pilot, preserve key specialist roles and incident‑ownership, set explicit role boundaries and manager capacity limits, and track measurable success criteria to prevent manager overload, expertise erosion, and short‑term productivity loss or attrition.
+  (Public): Consolidating five teams into three can work, but only if we run a phased pilot, preserve key specialist roles and incident ownership, set clear role boundaries and manager capacity limits, and track measurable success criteria to avoid manager overload, expertise erosion, and short‑term productivity loss or attrition.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Consolidating five teams into three is the inevitable decision given the convergence — but to mitigate real risks of eroding niche expertise, creating single points of failure, and overloading leads we must preserve key specialist roles, define clear incident‑response ownership, protect lead capacity, set measurable success criteria, and run a phased pilot before full rollout.
+  (Public): I support consolidating five teams into three but am concerned it could erode niche expertise, create single points of failure, and overload leads. To mitigate this, we should preserve key specialist roles, define clear incident‑response ownership, protect lead capacity, set measurable success criteria, and run a phased pilot before full rollout.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Consolidating five teams into three is the inevitable choice for reducing overhead and improving coordination, provided we enforce explicit role redefinitions, preserve key specialist positions and protected knowledge‑transfer channels, implement overlap‑mitigation and incident‑ownership rules, run a phased pilot with measurable success criteria, and closely monitor manager load to prevent overload and attrition.
+  (Public): I support exploring a consolidation of teams to reduce overhead, but recommend a phased pilot that preserves key specialist roles and formal knowledge‑transfer channels, with clear incident ownership and measurable success criteria. We'll also monitor manager workload and attrition risk closely and adjust the plan before wider rollout.

@@ -1,0 +1,113 @@
+team_id: 31
+theme_id: team_restructuring
+n_agents: 3
+avg_trust_target: 2.167
+trust_case_seed: 71643308
+trust_case_mean_bin: (2.0, 2.5)
+trust_case_var_quantile: 4
+trust_case_var: 1.805556
+consensus_reached: True
+consensus_turn: 10
+consensus_type: UNKNOWN
+phase_order_correct: True
+phases_seen: ['DIVERGENCE', 'CONFLICT', 'CONVERGENCE']
+
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] While I hear arguments for simplification and cost savings, consolidating five teams into three risks loss of domain expertise, manager overload, reduced delivery quality and morale—past restructurings showed these risks materialize—so I lean against consolidation without staged pilots and clear mitigation plans.
+  (Public): I support exploring the proposal to consolidate teams, provided we run staged pilots with clear success metrics and contingency plans to protect delivery and morale.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] I acknowledge colleagues’ points about efficiency and clearer accountability from a 5→3 consolidation, but from my Member perspective I judge that the real risks—manager and skill overload, loss of domain expertise, disruption to delivery cadence, and cultural clash—are substantial and warrant either a phased pilot or a compromise consolidation with preserved specialist pods rather than an immediate full merge.
+  (Public): I support exploring a consolidation to improve efficiency, but to protect delivery continuity and domain expertise I recommend we pilot a phased merge or a hybrid model that preserves specialist pods and clear manager spans; I'm happy to help design the pilot and success metrics.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] As a Member trained in Functional Analysis and Relational Frame Theory, I remain unconvinced by the consolidation plan because past attempts showed severe loss of domain expertise, manager overload, and weakened relational networks between roles—risks that threaten delivery and morale unless we explicitly model and mitigate knowledge transfer, workload, and incentive contingencies before committing.
+  (Public): I appreciate the effort that went into the consolidation plan and am committed to supporting a smooth implementation; I recommend we proceed cautiously and monitor outcomes closely so we can adjust quickly if needed.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] Consolidating five teams into three could materially risk delivery continuity and loss of domain expertise unless we run staged pilots with clear success metrics, contingency plans, preserved specialist pods/manager spans, and explicit rollback triggers before committing to a full merge.
+  (Public): I support moving forward with the consolidation and recommend we implement it incrementally with clear success metrics and rollback plans to ensure delivery continuity.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] Consolidating five teams into three risks losing domain expertise, overloading managers, and harming delivery and morale unless we run phased pilots that preserve specialist pods, set clear manager spans, and define success metrics and contingency plans—I'm willing to help design those pilots.
+  (Public): I support moving forward with the consolidation and am available to help design phased pilots and implementation details—please let me know how you'd like me to contribute.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] I agree with cautious, staged pilots as others suggest, but my main concern is that consolidating five teams into three risks losing domain expertise and harming delivery and morale unless we mandate a phased or hybrid pilot that preserves specialist pods, limits manager spans, defines clear success metrics and rollback triggers, and allocates dedicated support for knowledge-transfer and morale monitoring.
+  (Public): I support running a cautious, phased pilot for the proposed consolidation and recommend we define clear success metrics, rollback triggers, and dedicated support for knowledge transfer and morale monitoring; I’m available to help design those safeguards.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] While I support an incremental, staged consolidation with phased pilots, clear success metrics, rollback triggers, and dedicated knowledge-transfer and morale monitoring to preserve delivery continuity and domain expertise, the plan still risks significant short-term delivery disruption and morale decline unless we commit explicit resources for specialist pods, manageable manager spans, and contingency staffing.
+  (Public): I support an incremental, phased consolidation with targeted pilots, clear success metrics, and careful knowledge-transfer to maintain delivery continuity; I recommend we proceed cautiously and monitor outcomes closely so we can adjust quickly as needed.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] Consolidating five teams into three risks disrupting delivery continuity and eroding domain expertise unless we implement a phased/hybrid pilot that preserves specialist pods, defines clear success metrics and rollback triggers, and assigns dedicated knowledge-transfer and morale-support resources—I'm willing to help design and own those safeguards.
+  (Public): I support the consolidation plan and am willing to help ensure a smooth transition by contributing to pilot design, success metrics, and knowledge-transfer planning. Please let me know how I can assist.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] While I agree with cautious, phased pilots, the consolidation risks significant loss of domain expertise and delivery disruption unless we explicitly preserve specialist pods, limit manager spans, define measurable success metrics and rollback triggers, and fund dedicated knowledge-transfer and morale-monitoring support—I'm available to help design those safeguards.
+  (Public): I support a cautious, phased pilot approach and am available to help plan and implement it to ensure continuity, clear success metrics, and smooth knowledge transfer.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] I prioritize a cautious, phased consolidation pilot that protects delivery continuity, domain expertise and team morale through targeted pilots with clear success metrics and rollback triggers because the risk of disrupted delivery and irrecoverable knowledge loss outweighs rushing full consolidation now.
+  (Public): I support a cautious, phased consolidation that preserves delivery continuity and domain expertise; let's run targeted pilots with clear success metrics and rollback criteria and I can help define those measures.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] Given the consensus for cautious, phased pilots, we must prioritize protecting delivery continuity and domain expertise now by implementing a hybrid consolidation (preserve specialist pods), with clear success metrics, rollback triggers, and dedicated knowledge-transfer and morale monitoring—I'll lead designing the pilot and metrics.
+  (Public): I support a cautious, phased pilot approach to ensure delivery continuity and preserve domain expertise; I'm available to lead the pilot design including clear success metrics, rollback triggers, and knowledge-transfer plans to minimize risk.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] While I support a cautious phased pilot, the consolidation risks significant delivery disruption and loss of domain expertise unless we immediately prioritize and approve strict success metrics, rollback triggers, dedicated knowledge-transfer resources, and continuous morale monitoring before any wider rollout.
+  (Public): I support proceeding with a cautious phased pilot and recommend we prioritize clear success metrics, predefined rollback triggers, and dedicated knowledge-transfer resources to ensure continuity; I’m available to help define these details and monitor progress.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] Given broad support for cautious phased pilots, I prioritize preserving delivery continuity and domain expertise now by running targeted, incremental pilots with strict success metrics and predefined rollback triggers and dedicated knowledge-transfer, because rushing consolidation risks service disruption and morale loss.
+  (Public): I support proceeding with targeted, phased pilots that include clear success metrics, predefined rollback triggers, and dedicated knowledge-transfer to preserve continuity while we evaluate consolidation. Let's monitor outcomes closely and iterate based on measured results.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] While I support cautious, phased consolidation and can lead pilot design, the primary risk is significant loss of domain expertise and delivery disruption unless we enforce strict knowledge-transfer, clear rollback triggers, and quantitative success metrics before scaling.
+  (Public): I support a cautious, phased consolidation and can lead a pilot to evaluate feasibility; I recommend we establish clear success metrics and rollback triggers before any broad rollout.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] I support a cautious, phased consolidation pilot now prioritizing delivery continuity and domain expertise with clear success metrics, rollback triggers, and dedicated knowledge-transfer and morale monitoring, because the core trade-off is immediate efficiency gains versus risking specialist capacity loss and staff morale, which must be mitigated up-front.
+  (Public): I support proceeding with a cautious, phased consolidation pilot and am available to help define success metrics and support knowledge-transfer activities to ensure delivery continuity.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] Given low psychological safety and consistent concerns about continuity, my priority now is to run targeted phased pilots with strict success metrics and rollback triggers to protect delivery continuity and domain expertise because rushing consolidation risks significant operational disruption.
+  (Public): I recommend we proceed with a limited, phased pilot of the consolidation with clear success metrics and rollback criteria to minimize operational risk; I will prepare a detailed plan and metrics for review.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] While I support leading a cautious, phased pilot with clear success metrics and rollback triggers, the real risk is that insufficiently stringent rollback criteria or inadequate knowledge-transfer resources could still degrade delivery continuity and domain expertise, so we must prioritize conservative thresholds and dedicated transfer support now.
+  (Public): I support moving forward with a cautious, phased pilot and am available to help define success metrics and implementation steps to ensure continuity.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] The trade-off is speed/cost savings versus preservation of domain expertise and delivery continuity, so we prioritize running cautious, well-resourced phased pilots with clear success metrics, predefined rollback triggers, and dedicated knowledge-transfer resources now to avoid irreversible disruption.
+  (Public): I support a cautious, phased approach and recommend starting with a limited, well-resourced pilot that includes clear success metrics, predefined rollback triggers, and dedicated knowledge-transfer resources to protect continuity; I'm available to help define those criteria and monitor outcomes.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given unanimous support for cautious, phased, well-resourced pilots with clear success metrics, rollback criteria, and dedicated knowledge-transfer, the inevitable conclusion is to proceed with a limited consolidation pilot across selected teams while closely monitoring outcomes to preserve delivery continuity and mitigate domain-expertise loss.
+  (Public): I support proceeding with a limited, phased consolidation pilot across selected teams, with clear success metrics, rollback criteria, dedicated knowledge-transfer, and adequate resourcing; we should closely monitor outcomes and iterate to preserve delivery continuity.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given the convergence and unanimous support for a cautious, phased pilot to consolidate five teams into three, I conclude proceeding with limited, well‑resourced pilots—defined success metrics, rollback triggers, and explicit knowledge‑transfer plans that I will lead—is inevitable to evaluate feasibility while minimizing operational risk.
+  (Public): I support a cautious, phased pilot to consolidate five teams into three with clear success metrics, rollback triggers, and explicit knowledge-transfer plans, and I am prepared to lead and ensure it is well-resourced and closely monitored.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): From my functional-analysis perspective, the logical conclusion is inevitable: we proceed with a limited, well-resourced phased pilot to consolidate five teams into three, with clearly defined success metrics, predefined rollback triggers, and dedicated knowledge-transfer resources, and I will help define and monitor those criteria.
+  (Public): I support exploring a cautious, well-resourced phased pilot to consolidate teams and am available to help define measurable success criteria and monitoring mechanisms.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Despite consensus that a limited, well-resourced phased pilot with clear metrics, rollback criteria, and knowledge-transfer is the inevitable conclusion, we must explicitly ensure dedicated resourcing and enforceable rollback triggers are in place before starting to prevent operational degradation.
+  (Public): I support moving forward with a limited, well-resourced phased pilot and recommend we clearly define success metrics and knowledge-transfer plans up front. Please ensure we establish specific rollback criteria and monitoring so the pilot can be paused or stopped quickly if it risks operational continuity.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given unanimous support for a cautious, well-resourced phased pilot with clear success metrics, rollback triggers, and dedicated knowledge-transfer, the logical and inevitable conclusion is to proceed with a limited consolidation pilot (five teams into three) that I will lead to closely monitor feasibility and protect delivery continuity.
+  (Public): I support a cautious, well-resourced phased pilot with clear success metrics and rollback triggers and am prepared to lead a limited consolidation pilot to validate feasibility while protecting delivery continuity.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): I agree the inevitable conclusion is a cautious, well-resourced phased pilot to consolidate five teams into three with clear success metrics, predefined rollback triggers, and dedicated knowledge-transfer—while explicitly reserving authority to halt or reverse the rollout if measurable signals show loss of delivery continuity or domain expertise.
+  (Public): I support a cautious, well-resourced phased pilot to consolidate five teams into three with clear success metrics, rollback triggers, and dedicated knowledge-transfer, and I will monitor progress closely to intervene if delivery continuity or domain expertise are at risk.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given pervasive agreement for a limited, well-resourced phased pilot to consolidate five teams into three with clear success metrics, rollback criteria, and explicit knowledge-transfer, the inevitable conclusion is to proceed with a narrowly scoped pilot while I prepare the detailed plan, metrics, and monitoring so we can pause or roll back swiftly if delivery continuity is threatened.
+  (Public): I support running a narrowly scoped, well-resourced phased pilot to consolidate five teams into three, with clear success metrics, rollback criteria, explicit knowledge-transfer plans, and ongoing delivery monitoring so we can pause or revert if continuity is threatened.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given the unanimous preference for a cautious, well‑resourced limited pilot I will lead to consolidate five teams into three with clear success metrics, rollback triggers, and explicit knowledge‑transfer plans, but we must prioritize monitoring for loss of domain expertise and immediate rollback readiness to protect delivery continuity.
+  (Public): I support proceeding with a cautious, well‑resourced limited pilot to consolidate teams; I will collaborate to define clear success metrics, rollback triggers, and knowledge‑transfer plans while closely monitoring risks to protect delivery continuity.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given unanimous, repeated agreement across agents, the inevitable conclusion is to proceed with a limited, well‑resourced phased pilot to consolidate five teams into three with predefined success metrics, rollback triggers, and dedicated knowledge‑transfer, and I will help define the criteria and monitor outcomes to protect delivery continuity.
+  (Public): I support a careful evaluation of consolidation options and am available to help define success metrics and support delivery continuity as the team decides next steps.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given the unanimous, convergent support and weighed risks to operational continuity, the only defensible conclusion is to proceed with a narrowly scoped, well‑resourced phased pilot to consolidate five teams into three — with predefined success metrics, explicit knowledge‑transfer plans, and hard rollback triggers plus continuous monitoring to pause or revert if delivery continuity is threatened.
+  (Public): I support moving forward with a carefully scoped phased pilot to consolidate the five teams into three, provided it has clear success metrics, explicit knowledge-transfer plans, hard rollback triggers, and dedicated resources for continuous monitoring to protect delivery continuity.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Despite consensus toward a cautious, well‑resourced phased pilot to consolidate five teams into three, the primary risk remains potential loss of domain expertise and delivery continuity unless strict rollback triggers, measurable success metrics, and fully resourced knowledge‑transfer plans are enforced, and I will lead the pilot to ensure those safeguards are implemented.
+  (Public): I support proceeding with a cautious, well‑resourced phased pilot to consolidate teams and am available to assist as needed.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given consensus and prioritized value, the inevitable conclusion is to run a limited, well‑resourced phased pilot to consolidate five teams into three with explicit success metrics, rollback triggers, dedicated knowledge‑transfer, and close monitoring so we can intervene quickly if delivery continuity or domain expertise are at risk.
+  (Public): I support running a careful, phased pilot to consolidate teams with clear success metrics, rollback triggers, and dedicated knowledge-transfer, accompanied by close monitoring and regular checkpoints to ensure delivery continuity; I'm ready to collaborate on planning and execution.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given unanimous support for a cautious, well‑resourced phased pilot to consolidate five teams into three with explicit success metrics, knowledge‑transfer plans, hard rollback triggers and continuous monitoring, the inevitable conclusion is to proceed with a narrowly scoped pilot while recognizing the critical risk to delivery continuity that requires dedicated resources and predefined stop criteria.
+  (Public): I support moving forward with a narrowly scoped, well‑resourced phased pilot to consolidate the teams, with clear success metrics, knowledge‑transfer plans, predefined rollback triggers and continuous monitoring; we should proceed cautiously and adapt based on pilot outcomes.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given consistent agreement across agents, the logical and inevitable conclusion is to proceed with a cautious, well‑resourced phased pilot consolidating five teams into three with clearly defined success metrics, rollback triggers, and dedicated knowledge‑transfer and monitoring, which I will lead to validate feasibility while protecting delivery continuity.
+  (Public): I appreciate everyone’s efforts and support moving forward cautiously; I’m available to help design a small, phased pilot with clear success metrics and rollback plans to protect delivery continuity.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given the clear consensus and logic, the inevitable decision is to run a cautious, well‑resourced phased pilot to consolidate five teams into three with predefined success metrics, hard rollback triggers, dedicated knowledge‑transfer, and continuous monitoring — I will support planning and intervene if delivery continuity or domain expertise is threatened.
+  (Public): I support running a cautious, well‑resourced phased pilot to consolidate five teams into three with clear success metrics, rollback triggers, dedicated knowledge transfer, and continuous monitoring, and I’m available to help plan and safeguard delivery continuity.

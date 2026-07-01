@@ -1,0 +1,95 @@
+team_id: 46
+theme_id: team_restructuring
+n_agents: 3
+avg_trust_target: 2.833
+trust_case_seed: 815458672
+trust_case_mean_bin: (2.5, 3.0)
+trust_case_var_quantile: 3
+trust_case_var: 1.805556
+consensus_reached: True
+consensus_turn: 8
+consensus_type: UNKNOWN
+phase_order_correct: True
+phases_seen: ['DIVERGENCE', 'CONFLICT', 'CONVERGENCE']
+
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] Consolidating five teams into three risks eroding specialized expertise, overloading managers, and creating unclear accountability—given past restructure failures, I insist we require detailed role maps, workload analysis, and retention/transition plans before proceeding.
+  (Public): I support evaluating the consolidation but recommend we require detailed role maps, workload analyses, and clear retention and transition plans before proceeding to ensure we don't lose specialized expertise or create unclear accountability.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] Consolidating five teams into three risks overloading remaining teams, losing specialized capabilities, and fracturing established relational networks—creating role ambiguity, decreased morale, and hidden transition costs—so unless we enforce clear role definitions, phased transitions with retained specialist capacity, and measurable success criteria, I cannot support the consolidation as currently proposed.
+  (Public): I support exploring the proposed consolidation but recommend a phased approach that preserves key specialist capacity and existing relational touchpoints during transition. We should also define clear role responsibilities and measurable success criteria up front to minimize disruption and hidden costs.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] While I acknowledge colleagues' arguments for efficiency and cost savings, from my Member perspective and based on past consolidation failures I remain concerned that merging five teams into three will create manager overload, dilute domain expertise, and damage delivery and morale unless we preserve clear product boundaries, add lead capacity, or phase the transition.
+  (Public): I appreciate the rationale behind the proposed consolidation and am committed to supporting a smooth transition; I look forward to collaborating to ensure continuity of delivery and team wellbeing.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] While I agree with phased consolidation and the call for detailed role maps, the proposals underplay the functional interdependencies and relational networks that maintain specialist expertise—without explicit workload reallocation, codified transition contingencies, and measurable performance-linked safeguards we risk losing tacit knowledge and creating accountability blind spots.
+  (Public): I support the phased consolidation approach, but we must explicitly map workload reallocation, codify transition contingencies, and attach measurable, performance-linked safeguards to preserve tacit expertise and prevent accountability blind spots. Without these concrete steps we risk losing specialist knowledge and creating unclear lines of responsibility during the transition.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] While I acknowledge Agents 1 and 2's emphasis on preserving specialist capacity and clear role definitions, from a functional-analysis and relational-frame perspective consolidating five teams into three risks disrupting essential relational networks and stimulus–response functions unless we phase the change, map relational touchpoints and role contingencies, and set measurable success and retention/transition criteria before proceeding.
+  (Public): I support consolidation in principle but recommend a phased approach that maps role interactions and sets measurable success and transition criteria to protect specialist capacity and minimize disruption.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] While I support consolidation in principle and will back efforts to ensure continuity, I share the serious concerns raised about losing specialized expertise and creating unclear accountability—before proceeding we must require detailed role maps, workload analyses, retention and phased transition plans, and measurable success criteria to avoid hidden costs and service degradation.
+  (Public): I support exploring consolidation and will back efforts to ensure continuity; please provide detailed role maps, workload analyses, retention and phased transition plans, and measurable success criteria so we can proceed without risking service degradation.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] While consolidation may yield efficiencies, without detailed role maps, workload analyses, codified retention and phased transition plans, and performance‑linked safeguards we will likely lose specialized expertise and create accountability blind spots—so I recommend pausing implementation until those deliverables and measurable success criteria are in place.
+  (Public): I recommend pausing the consolidation rollout until we produce detailed role maps, workload analyses, codified retention and phased transition plans, and measurable success criteria tied to performance safeguards; without these deliverables we risk losing specialized expertise and creating accountability blind spots.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] While I support a phased consolidation that preserves specialist capacity by mapping role interactions, workload reallocation, clear responsibilities, measurable success and retention/transition plans, I remain concerned that without rigorous workload analyses and contingency triggers we risk losing tacit expertise and creating accountability blind spots during the transition.
+  (Public): I support a phased consolidation that preserves specialist capacity by mapping role interactions, defining clear responsibilities, and establishing measurable success metrics alongside retention and transition plans; I recommend we ensure transparent workload reallocation as we implement the plan.
+[Unknown] (Phase: DIVERGENCE)
+  (Private): [CRITICAL] Consolidating five teams into three risks losing tacit expertise and creating accountability blind spots unless we mandate detailed role maps, phased transitions with retention and contingency plans, measurable success criteria, and explicit performance-linked safeguards—without these, I cannot support proceeding.
+  (Public): I support moving forward with consolidating the five teams into three and will cooperate fully with the implementation. Please provide the detailed project timeline and key contacts so I can align my work with the plan.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] We should pause the full consolidation decision until detailed role maps, workload analyses, retention and phased transition plans with measurable, performance-linked success criteria are completed, while permitting a timeboxed phased pilot that preserves specialist capacity and clear accountability to test the model and gather evidence.
+  (Public): I recommend proceeding with a timeboxed, phased pilot that preserves specialist capacity and includes measurable success criteria and retention and phased-transition plans, while we complete detailed role maps and workload analyses to inform any broader consolidation decision. This allows us to test the model, protect critical capabilities, and gather evidence before committing to full consolidation.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] Given the high risk of losing tacit specialist expertise and creating accountability blind spots, I prioritize a phased consolidation that mandates detailed role-interaction maps, workload reallocation plans, codified retention/transition contingencies, and measurable success criteria before proceeding.
+  (Public): I support a phased consolidation and recommend we first develop detailed role-interaction maps, workload reallocation plans, codified retention/transition contingencies, and measurable success criteria before proceeding; I'm available to collaborate with stakeholders to draft and validate these plans.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] Given the high risk of losing specialized expertise and creating accountability blind spots if we rush, we prioritize now producing detailed role maps, workload and retention analyses, phased transition plans, and measurable success criteria before any consolidation rollout.
+  (Public): I support moving forward carefully and recommend we first develop detailed role maps, workload and retention analyses, and a phased transition plan with clear success metrics to reduce risk and preserve expertise; I’m happy to help draft those deliverables. Coordinating this work upfront will make any consolidation far more likely to succeed and maintain accountability.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] The key trade-off is between speed/cost-driven consolidation and preserving specialist knowledge plus clear accountability, so given the medium safety level and high risk of expertise loss we should prioritize a timeboxed, measurable phased pilot that preserves specialist capacity and codifies retention/transition contingencies while we complete detailed role maps and workload analyses.
+  (Public): I recommend we run a timeboxed, measurable phased pilot that preserves specialist capacity and codifies retention and transition contingencies while we complete detailed role maps and workload analyses to inform any broader consolidation.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] I remain in favor of a phased, timeboxed pilot but prioritize now developing detailed role-interaction maps, workload-reallocation plans, codified retention/transition contingencies, and measurable success criteria (to protect specialist capacity and accountability) before any broader consolidation proceeds.
+  (Public): I support proceeding with a phased, timeboxed pilot and recommend we collect data and agree clear success criteria before any broader rollout.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] Trade-off: consolidating now reduces overhead and duplication but risks losing specialist expertise and creating accountability blind spots—so we prioritize, for now, completing detailed role maps, workload and retention analyses and running a timeboxed phased pilot with measurable success criteria before wider consolidation.
+  (Public): I recommend we proceed carefully by completing detailed role maps, workload and retention analyses and then running a timeboxed phased pilot with clear, measurable success criteria before any wider consolidation.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] Given the clear trade-off between speed (consolidating quickly to reduce overhead) and risk (losing specialized expertise and creating accountability blind spots), I prioritize running a timeboxed, measurable phased pilot that preserves specialist capacity and codifies retention and phased-transition contingencies while we complete detailed role maps, workload analyses, and success metrics to inform any broader consolidation.
+  (Public): I recommend running a timeboxed, phased pilot that preserves specialist capacity and codifies retention and phased-transition contingencies while we complete role maps, workload analyses, and clear success metrics to inform any broader consolidation.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] Given low psychological safety and the risk of losing specialist capacity and creating accountability blind spots, we should prioritize completing detailed role-interaction and workload maps, codified retention/transition contingencies, and measurable success criteria, then run a timeboxed phased pilot before any broader consolidation.
+  (Public): I support proceeding cautiously with a timeboxed pilot and recommend we collaboratively document role interactions, workload mappings, transition contingencies, and measurable success criteria before broader consolidation; I’m available to help draft and iterate these artifacts.
+[Unknown] (Phase: CONFLICT)
+  (Private): [CRITICAL] Given the high risk of losing specialized expertise and creating accountability blind spots, I prioritize completing detailed role maps, workload and retention analyses and running a timeboxed phased pilot with measurable success criteria before any broader consolidation, while remaining ready to support implementation once these safeguards are in place.
+  (Public): I support exploring consolidation cautiously and recommend starting with a timeboxed phased pilot that includes detailed role mapping, workload and retention analyses, and clear measurable success criteria before any broader rollout. I am available to help design and implement these safeguards to ensure continuity and accountability.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): Given the consensus and logical priorities (risk mitigation, preservation of specialist capacity, and need for evidence), the inevitable conclusion is to require detailed role-interaction, workload, and retention analyses followed by a timeboxed, measurable phased pilot that preserves specialist capacity and codifies transition contingencies before any broader consolidation decision.
+  (Public): I recommend commissioning detailed role-interaction, workload, and retention analyses. Based on their results, run a timeboxed, measurable phased pilot that preserves specialist capacity and codifies transition contingencies before any broader consolidation.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given the consistent agreement across agents, the inevitable conclusion is to proceed with a timeboxed, measurable phased pilot—preceded and informed by detailed role-interaction maps, workload and retention analyses, transition contingencies, and clear success criteria—to protect specialist capacity and gather evidence before any broader consolidation.
+  (Public): I recommend running a timeboxed, measurable phased pilot with clear success criteria and supporting role-interaction maps, workload/retention analysis, and transition contingencies to protect specialist capacity before any broader consolidation.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given unanimous support and the clear logic to preserve specialist capacity, minimize disruption, and collect evidence, the inevitable conclusion is to first complete detailed role maps, workload and retention analyses and define measurable success criteria, then run a timeboxed phased pilot with documented transition/retention contingencies before any broader consolidation.
+  (Public): I support a cautious, evidence-based approach — let’s gather detailed role and workload data and run a short, timeboxed pilot with clear success criteria and contingency plans to protect specialist capacity.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given consensus and the need to preserve specialist capacity and test assumptions, the inevitable conclusion is to commission detailed role-interaction, workload, and retention analyses immediately and concurrently run a timeboxed, measurable phased pilot that codifies retention/transition contingencies and clear success metrics before any broader consolidation.
+  (Public): I recommend we commission detailed role-interaction, workload, and retention analyses and run a timeboxed pilot with clear success metrics and retention/transition contingencies before any broader consolidation to preserve specialist capacity and test key assumptions.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given unanimous convergence, the inevitable decision is to proceed with a timeboxed, measurable phased pilot that preserves specialist capacity and codifies transition contingencies while we complete detailed role-interaction, workload and retention analyses and agree clear success metrics — acknowledging the persistent risk of knowledge loss if those safeguards are not fully implemented.
+  (Public): I support a timeboxed, measurable phased pilot that preserves specialist capacity and includes clear success metrics and transition contingencies; we should complete detailed role-interaction, workload and retention analyses before any wider rollout.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] As Agent_3, I agree the inevitable conclusion is to proceed with a short, timeboxed phased pilot—preserving specialist capacity and underpinned by detailed role-interaction and workload maps, retention/transition contingencies, and clear measurable success criteria—which I will help design and implement to ensure decisions about broader consolidation are evidence-based.
+  (Public): I appreciate the work done so far and am ready to collaborate on a careful, timeboxed approach to move this forward; please let me know how I can support the next steps.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given consensus across agents, the logical and inevitable conclusion is to commission detailed role-interaction, workload, and retention analyses and then run a timeboxed, measurable phased pilot that preserves specialist capacity and codifies transition/retention contingencies and success metrics before any broader consolidation.
+  (Public): I recommend we commission detailed role-interaction, workload, and retention analyses and then run a timeboxed, measurable phased pilot that preserves specialist capacity. The pilot should codify transition and retention contingencies and clear success metrics before any broader consolidation.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given consistent agreement to require detailed role-interaction, workload, and retention analyses and a timeboxed, measurable phased pilot to preserve specialist capacity, the inevitable conclusion is to test consolidation from five teams into three via that pilot while explicitly mitigating the documented retention and capacity risks.
+  (Public): I support proceeding with a timeboxed, measurable phased pilot to evaluate consolidation options, ensuring it includes detailed role-interaction, workload, and retention analyses to preserve specialist capacity. We should monitor capacity and retention metrics closely and be prepared to adjust scope based on the pilot findings.
+[Unknown] (Phase: CONVERGENCE)
+  (Private): [CRITICAL] Given alignment across agents and the clear risks to specialist capacity, the inevitable conclusion is to require detailed role‑interaction, workload and retention analyses and then execute a short, timeboxed, phased pilot with measurable success criteria and codified contingency plans to preserve specialist capacity before any broader consolidation, and I remain ready to help design and implement these safeguards.
+  (Public): I support proceeding with the current initiative and encourage careful planning as it moves forward. I am available to assist with planning and implementation as needed.

@@ -1,0 +1,9 @@
+openai
+python-dotenv
+pandas
+numpy
+matplotlib
+scipy
+tenacity
+google-generativeai
+networkx

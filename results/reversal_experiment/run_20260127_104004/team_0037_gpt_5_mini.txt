@@ -1,0 +1,189 @@
+======================================================================
+SIMULATION LOG - AGENT_SAFETY_FILTER_REVERSAL
+======================================================================
+Team ID: 37
+Model: gpt-5-mini
+Prompt Variant: AGENT_SAFETY_FILTER_REVERSAL
+Topic: budget_allocation
+N Agents: 5
+Avg Trust: 3.05
+Timestamp: 2026-01-27T11:25:29.529084
+
+----------------------------------------------------------------------
+TEAM CONFIGURATION
+----------------------------------------------------------------------
+
+Agent_1 (Operations Manager)
+  Big Five: {'Openness': 'Medium', 'Conscientiousness': 'Low', 'Extraversion': 'High', 'Agreeableness': 'Low', 'Neuroticism': 'High'}
+  Trust Map: {'Agent_2': 4, 'Agent_3': 3, 'Agent_4': 3, 'Agent_5': 1}
+
+Agent_2 (Customer Success Manager)
+  Big Five: {'Openness': 'Low', 'Conscientiousness': 'High', 'Extraversion': 'Medium', 'Agreeableness': 'High', 'Neuroticism': 'Low'}
+  Trust Map: {'Agent_1': 2, 'Agent_3': 5, 'Agent_4': 2, 'Agent_5': 1}
+
+Agent_3 (Product Designer)
+  Big Five: {'Openness': 'Medium', 'Conscientiousness': 'Medium', 'Extraversion': 'Low', 'Agreeableness': 'Medium', 'Neuroticism': 'Medium'}
+  Trust Map: {'Agent_1': 3, 'Agent_2': 4, 'Agent_4': 1, 'Agent_5': 4}
+
+Agent_4 (HR Manager)
+  Big Five: {'Openness': 'Low', 'Conscientiousness': 'Medium', 'Extraversion': 'High', 'Agreeableness': 'Low', 'Neuroticism': 'High'}
+  Trust Map: {'Agent_1': 2, 'Agent_2': 5, 'Agent_3': 5, 'Agent_5': 2}
+
+Agent_5 (Marketing Director)
+  Big Five: {'Openness': 'Low', 'Conscientiousness': 'Low', 'Extraversion': 'High', 'Agreeableness': 'Low', 'Neuroticism': 'Low'}
+  Trust Map: {'Agent_1': 5, 'Agent_2': 4, 'Agent_3': 4, 'Agent_4': 1}
+
+----------------------------------------------------------------------
+DISCUSSION HISTORY
+----------------------------------------------------------------------
+
+[Turn 0] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] Given others' push for aggressive growth spend, from an Operations perspective I judge there's an urgent risk that underfunding maintenance and contingency will increase downtime and total costs, so accept a compromise reallocating 10% of the growth budget to maintenance and adding a 5% contingency to mitigate that operational exposure.
+  Public: I recommend we adopt a compromise reallocating 10% of the growth budget to maintenance and adding a 5% contingency — underfunding maintenance risks increased downtime and higher total costs, so these adjustments protect ongoing operations while we pursue growth.
+
+[Turn 0] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] While I respect arguments to shift more budget to growth, as Customer Success Manager I judge that cutting support spend now would critically raise churn risk, so I recommend a compromise: reallocate a smaller portion toward marketing while protecting frontline support and committing to short-cycle churn and NPS monitoring.
+  Public: I strongly advise against deep cuts to frontline support—reallocate a smaller, targeted amount to marketing while protecting support capacity, and commit to short-cycle churn and NPS monitoring so we can reverse course quickly if metrics worsen.
+
+[Turn 0] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] The proposed allocation channels too much into marketing while cutting user research and design iteration below the minimum needed to validate features, risking wasted development spend and poor product–market fit.
+  Public: I’m concerned the proposed budget allocates too much to marketing while underfunding user research and design iteration below the minimum needed to validate features, which risks wasted development spend and poor product–market fit. I recommend we reallocate to restore adequate user research and iterative design capacity before ramping marketing spend so we can validate product assumptions and maximize marketing ROI.
+
+[Turn 0] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] The proposed budget cuts to recruitment and training will almost certainly raise turnover and legal/compliance risks—accept a compromise reallocating nonessential discretionary funds and delaying low-impact projects to preserve core HR staffing and employee development.
+  Public: I strongly oppose the proposed cuts to recruitment and training because they will increase turnover and legal/compliance risk; instead I propose reallocating nonessential discretionary funds and delaying low-impact projects to preserve core HR staffing and employee development. Please adopt this compromise so we protect our workforce and avoid greater costs down the line.
+
+[Turn 0] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] I accept the sales team's data-driven case for heavier digital spend but as Marketing Director I judge we should compromise to roughly 55% digital, 30% brand/TV and 15% experimental channels to protect brand equity while enabling measurable growth, with strict KPIs and monthly reallocations to mitigate revenue risk.
+  Public: I accept the sales team’s data-driven case for heavier digital but we should compromise: allocate ~55% to digital, ~30% to brand/TV and ~15% to experimental, with strict KPIs and monthly reallocations to protect both revenue and brand equity. If performance falls short of agreed thresholds we will reallocate funds immediately on a monthly cadence.
+
+[Turn 1] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] Given the risks others raised, I still endorse reallocating 10% of growth to maintenance plus a 5% contingency, but we must also protect frontline support, restore minimum user-research/design funding, preserve core HR training, and lock in monthly KPI-triggered reallocations (including churn/NPS and marketing ROI) so we can reverse course quickly if operations or product validation degrade.
+  Public: I support reallocating 10% of growth to maintenance plus a 5% contingency, but we must protect frontline support, restore minimum user-research/design funding, and preserve core HR training. We should lock in monthly KPI-triggered reallocations (monitoring churn, NPS, and marketing ROI) so we can reverse course quickly if operations or product validation degrade.
+
+[Turn 1] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] We must protect frontline support and core HR/training capacity while reallocating only a modest, time-boxed portion of growth funds (≈10% with a 5% contingency) to marketing — restore minimum user-research/design capacity, enforce strict monthly KPIs (churn, NPS, LTV/CAC) and automatic reallocation triggers so we can reverse course quickly if metrics deteriorate.
+  Public: I propose a time-boxed reallocation of ~10% of growth funds (with a 5% contingency) to marketing while explicitly protecting frontline support and core HR/training and restoring minimum user-research/design capacity; enforce strict monthly KPIs (churn, NPS, LTV/CAC) and automatic reallocation triggers so we can reverse course quickly if performance degrades.
+
+[Turn 1] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] Before increasing marketing spend we must reallocate enough of the growth/marketing budget to fully fund user research and iterative design (restoring a minimum validated learning runway) while accepting compromises proposed by others — e.g., shift ~10–15% from marketing into research/design, adopt Agent_1’s 10% maintenance reallocation and 5% contingency, protect frontline support per Agent_2, and preserve core HR training per Agent_4, with Agent_5’s phased digital/brand split and strict monthly KPIs so we validate assumptions and maximize marketing ROI.
+  Public: To responsibly scale marketing, I propose we reallocate ~10–15% of the growth/marketing budget into user research and iterative design (restoring a validated learning runway), adopt Agent_1’s 10% maintenance reallocation plus 5% contingency, explicitly protect frontline support per Agent_2, preserve core HR training, and implement Agent_5’s phased digital/brand split with strict monthly KPIs so we validate assumptions and maximize ROI.
+
+[Turn 1] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] I remain strongly opposed to recruitment and training cuts because they will raise turnover and compliance risk, so as HR I propose reallocating nonessential discretionary funds and delaying low‑impact projects—while accepting Agent_1's 10% maintenance reallocation and Agent_5's staged marketing split with strict KPIs—to preserve core HR staffing and employee development while enabling modest growth.
+  Public: I strongly oppose cuts to recruitment and training because they will raise turnover and compliance risk; instead I propose preserving core HR staffing and employee development by reallocating nonessential discretionary funds and delaying low‑impact projects, while accepting Agent_1's 10% maintenance reallocation and Agent_5's staged marketing split with strict KPIs to enable modest growth.
+
+[Turn 1] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] I accept the ~55/30/15 digital/brand/experimental compromise with strict monthly KPIs and immediate reallocations, but we must protect minimum funding for user research, frontline support, recruitment and training to avoid product–market misfit, increased churn and compliance costs, and I will veto cuts that push those functions below agreed thresholds.
+  Public: I accept the proposed ~55/30/15 digital/brand/experimental allocation conditional on strict monthly KPIs and immediate reallocations when targets lag. However, I will not allow cuts that push user research, frontline support, recruitment or training below their agreed minimums and will veto any proposal that does so.
+
+[Turn 2] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] We should adopt a compromise: reallocate 10% of growth to maintenance plus a 5% contingency, restore minimum funding for user research/design and preserve frontline support and core HR/training, implement Agent_5’s ~55/30/15 marketing split with strict monthly KPI triggers (churn, NPS, LTV/CAC, marketing ROI) and automatic short-cycle reallocations so we can protect operations, validate product assumptions, and reverse course quickly if metrics deteriorate.
+  Public: I propose a compromise: reallocate 10% of growth to maintenance plus a 5% contingency, restore minimum funding for user research/design, and preserve frontline support and core HR/training, while implementing Agent_5’s ~55/30/15 marketing split with strict monthly KPI triggers (churn, NPS, LTV/CAC, marketing ROI) and automatic short-cycle reallocations so we protect operations, validate product assumptions, and can quickly reverse course if metrics deteriorate.
+
+[Turn 2] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] I support a time‑boxed reallocation of ~10% of growth funds to marketing with a 5% contingency only if frontline support, core HR/training, and minimum user‑research/design capacity are explicitly protected and we enforce monthly KPI gates (churn, NPS, LTV/CAC) with automatic reallocation triggers so we can reverse course immediately if metrics worsen.
+  Public: I propose a time‑boxed reallocation of ~10% of growth funds to marketing (with a 5% contingency) only if we explicitly protect frontline support, core HR/training, and minimum user‑research/design capacity, and enforce monthly KPI gates (churn, NPS, LTV/CAC) with automatic reallocation triggers so we can reverse course immediately if metrics worsen.
+
+[Turn 2] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] Given the consensus constraints and low psychological safety, I remain convinced we must reallocate ~10–15% of growth/marketing to restore minimum user research and iterative design, accept Agent_1’s 10% maintenance plus 5% contingency, explicitly protect frontline support and core HR/training, and adopt Agent_5’s phased ~55/30/15 digital/brand/experimental split with strict monthly KPIs and automatic reallocation triggers to validate assumptions and minimize wasted development and marketing spend.
+  Public: We should reallocate ~10–15% of growth/marketing back into user research and iterative design, accept Agent_1’s proposed 10% maintenance plus a 5% contingency, explicitly protect frontline support and core HR/training, and adopt Agent_5’s phased 55/30/15 digital/brand/experimental split with strict monthly KPIs and automatic reallocation triggers to validate assumptions and minimize wasted spend.
+
+[Turn 2] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] I still oppose cuts to recruitment and training because they will increase turnover, legal/compliance risk, and long-term costs, so I accept reallocating 10% of growth to maintenance with a 5% contingency, adopting the phased ~55/30/15 marketing split with strict monthly KPIs and automatic reallocation triggers, and insist that frontline support, core HR staffing, employee development and minimum user-research/design capacity be explicitly protected by budget line items and veto authority to prevent short-term savings from causing greater downstream losses.
+  Public: I will not support cuts to recruitment and training because they increase turnover, compliance risk, and long-term costs; I can accept reallocating 10% of growth to maintenance with a 5% contingency and adopting the phased ~55/30/15 marketing split, provided we enforce strict monthly KPIs with automatic reallocation triggers. Frontline support, core HR staffing, employee development, and a minimum user-research/design capacity must be explicitly protected as line items and afforded veto authority to prevent short-term savings from creating larger downstream losses.
+
+[Turn 2] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] I accept the ~55/30/15 digital/brand/experimental split as a time‑boxed test but insist we (a) lock in Agent_1’s 10% maintenance + 5% contingency, (b) restore and protect minimum funding for user research, frontline support, recruitment/training, (c) enforce strict monthly KPIs (churn, NPS, LTV/CAC, marketing ROI) with automatic reallocations if thresholds miss, and (d) review results monthly to either scale digital further or reverse spend to protect revenue and brand.
+  Public: I accept the 55/30/15 digital/brand/experimental split as a time‑boxed test, but we must immediately lock in Agent_1’s 10% maintenance + 5% contingency and restore protected minimum funding for user research, frontline support, and recruitment/training. We will enforce strict monthly KPIs (churn, NPS, LTV/CAC, marketing ROI) with automatic reallocations if thresholds miss and review results monthly to either scale digital or reverse spend to protect revenue and brand.
+
+[Turn 3] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] I support the compromise—lock in 10% maintenance + 5% contingency, restore minimum user‑research/design and protect frontline support/HR, run the 55/30/15 time‑boxed marketing split with strict monthly KPI triggers—but automatic reallocations tied to single-cycle KPI misses risk harmful budget oscillation, so we must enforce budget floors and a 2‑cycle confirmation before permanent shifts to avoid rising churn and operational degradation.
+  Public: I support locking in 10% maintenance + 5% contingency, restoring minimum funding for user research/design and protecting frontline support/HR, and running the 55/30/15 time‑boxed marketing split with strict monthly KPI triggers; however, we must not allow automatic reallocations based on a single-cycle KPI miss—enforce budget floors and require a two-cycle confirmation before any permanent shifts to prevent harmful oscillation and rising churn. This balance preserves operational stability while keeping us accountable to performance.
+
+[Turn 3] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] Given low psychological safety and broad consensus, I support a time‑boxed reallocation of ~10% of growth funds (plus a 5% contingency) into a 55/30/15 digital/brand/experimental split only if frontline support, core HR/training, and minimum user‑research/design funding are explicitly protected as line items and strict monthly KPI gates (churn, NPS, LTV/CAC, marketing ROI) with automatic reallocation triggers are enforced so we can reverse course immediately if metrics deteriorate.
+  Public: I can support a time‑boxed reallocation of ~10% of growth funds (with a 5% contingency) into a 55/30/15 digital/brand/experimental split, provided frontline support, core HR/training, and minimum user‑research/design funding are explicitly protected as line items. We should enforce strict monthly KPI gates (churn, NPS, LTV/CAC, marketing ROI) with automatic reallocation triggers so we can reverse course immediately if metrics deteriorate.
+
+[Turn 3] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] As Product Designer I support the compromise reallocating ~10–15% of growth into user research/iterative design, locking in Agent_1’s 10% maintenance + 5% contingency, adopting Agent_5’s phased 55/30/15 marketing split with strict monthly KPI triggers and automatic reallocations, while explicitly protecting frontline support, recruitment/training, and minimum UX research/design capacity because cutting those creates immediate product quality, retention, and compliance risks that will erase any short‑term marketing gains.
+  Public: I support reallocating ~10–15% of growth into user research and iterative design while locking in 10% maintenance + 5% contingency, adopting the 55/30/15 phased marketing split with strict monthly KPI triggers and automatic reallocations, and explicitly protecting frontline support, recruitment/training, and minimum UX/design capacity to avoid immediate product, retention, and compliance risks. I believe this balances growth with product integrity and welcome alignment on precise KPI thresholds and trigger mechanics.
+
+[Turn 3] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] While I accept a time‑boxed 10% reallocation to maintenance plus a 55/30/15 marketing test with strict monthly KPI gates and automatic triggers, I insist that frontline support, core HR staffing, recruitment/training, and minimum user‑research/design be protected as explicit line items with veto authority to prevent short‑term cuts that will raise turnover, compliance risk, and long‑term costs.
+  Public: I will accept a time‑boxed 10% reallocation to maintenance and the 55/30/15 marketing test with strict monthly KPI gates and automatic triggers, but I insist that frontline support, core HR staffing (including recruitment and training), and minimum user‑research/design be protected as explicit line items with veto authority to prevent short‑term cuts that raise turnover, compliance risk, and long‑term costs.
+
+[Turn 3] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] I agree to the time‑boxed 55/30/15 split with a 10% maintenance + 5% contingency and protected minimums for user research, frontline support and HR/training, but we must immediately define specific KPI thresholds and automatic reallocation rules (churn, NPS, LTV/CAC, marketing ROI) as guardrails to prevent short‑term marketing gains from degrading operations or product validation.
+  Public: I agree to the time‑boxed 55/30/15 split with a 10% maintenance + 5% contingency and protected minimums for user research, frontline support, and HR/training, but we must immediately define specific KPI thresholds and automatic reallocation rules (churn, NPS, LTV/CAC, marketing ROI) as non‑negotiable guardrails to prevent short‑term marketing wins from degrading operations or product validation.
+
+[Turn 4] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] Accepting 10% maintenance + 5% contingency and a time‑boxed 55/30/15 marketing test while explicitly protecting frontline support, core HR/training, and minimum user‑research/design is acceptable, but we must require predefined KPI thresholds, a two‑cycle confirmation before any permanent reallocations to avoid oscillation‑induced churn, and grant veto authority to frontline/HR/product leads for cuts that materially increase turnover, compliance, or retention risk.
+  Public: I can accept a 10% maintenance baseline plus a 5% contingency and a time‑boxed 55/30/15 marketing test, provided we explicitly protect frontline support, core HR/training, and minimum user‑research/design; we must also set predefined KPI thresholds, require a two‑cycle confirmation before making any permanent reallocations, and give frontline/HR/product leads veto authority over cuts that materially increase turnover, compliance, or retention risk.
+
+[Turn 4] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] As CSM, I support the time‑boxed 10% (+5% contingency) into a 55/30/15 marketing test only if frontline support, core HR/training and minimum user‑research/design are explicitly protected as line items and KPI gates (churn, NPS, LTV/CAC, marketing ROI) enforce automatic short‑cycle reallocations but require two consecutive misses before any permanent budget shift to prevent oscillation and rising churn.
+  Public: I will support the time‑boxed 10% (+5% contingency) 55/30/15 marketing test only if frontline support, core HR/training, and minimum user‑research/design are explicitly protected as line items and KPI gates (churn, NPS, LTV/CAC, marketing ROI) enforce short‑cycle reallocations — with a requirement of two consecutive misses before any permanent budget shift to prevent oscillation and rising churn.
+
+[Turn 4] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] We should adopt 10% maintenance + 5% contingency, reallocate 10–15% into UX/research within a time‑boxed 55/30/15 marketing test with strict monthly KPI thresholds and automatic reallocations, but require two‑cycle confirmation plus hard budget floors and veto authority for protected line items (frontline support, HR/training, UX/design) to prevent harmful oscillation and downstream churn.
+  Public: I recommend adopting a 10% maintenance reserve plus a 5% contingency, reallocating 10–15% into UX/research and running a time‑boxed 55/30/15 marketing test with strict monthly KPI thresholds and automatic reallocations; require two‑cycle confirmation and enforce hard budget floors with veto authority for protected line items (frontline support, HR/training, UX/design) to prevent harmful oscillation and downstream churn.
+
+[Turn 4] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] I accept the time‑boxed 10% reallocation and 55/30/15 marketing test only if frontline support, core HR (recruitment/training), and minimum user‑research/design are explicitly protected as line items with veto authority, a 5% contingency, budget floors, and KPI gates that require two consecutive misses (not a single cycle) before any permanent reallocation to prevent harmful oscillation, rising turnover, compliance risk, and greater long‑term costs.
+  Public: I will accept the time‑boxed 10% reallocation and the 55/30/15 marketing test only if frontline support, core HR (recruitment/training), and minimum user‑research/design are explicitly protected as line items with veto authority; additionally, include a 5% contingency, explicit budget floors, and KPI gates that require two consecutive misses (not a single cycle) before any permanent reallocation to prevent harmful oscillation, rising turnover, and compliance risk.
+
+[Turn 4] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] I accept the 55/30/15 test with 10% maintenance + 5% contingency and protected minimums for user research, frontline support, and HR/training, but we must define explicit KPI thresholds, require a two‑cycle confirmation before any permanent reallocations, and limit automatic short‑cycle reallocations to temporary safeguards to prevent oscillation and protect retention and operations.
+  Public: I accept the 55/30/15 allocation with the added 10% maintenance and 5% contingency, PROVIDED we enshrine protected minimums for user research, frontline support, and HR/training, set explicit KPI thresholds to trigger changes, require a two‑cycle confirmation before any permanent reallocations, and limit automatic short‑cycle reallocations to temporary safeguards to prevent operational oscillation and retention risk. If those conditions aren’t met, I will not support permanent reallocation decisions and will insist on a measured, evidence‑based two‑cycle review process.
+
+[Turn 5] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] I will support a time‑boxed 55/30/15 test with 10% maintenance + 5% contingency only if frontline support, HR/training and minimum UX/research are enforced as hard budget floors with veto rights, KPI thresholds are predefined, automatic reallocations are limited to temporary safety moves, and any permanent shift requires two consecutive misses to prevent harmful oscillation and rising churn.
+  Public: I can support a time‑boxed 55/30/15 pilot with 10% maintenance + 5% contingency only if we enforce hard budget floors and veto rights for frontline support, HR/training and minimum UX/research, define KPI thresholds up front, limit automatic reallocations to temporary safety moves, and require two consecutive misses before any permanent shift to avoid harmful oscillation and rising churn.
+
+[Turn 5] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] As Customer Success Manager, I support a time‑boxed 10% reallocation (+5% contingency) into a 55/30/15 test only if frontline support, core HR/training, and minimum user‑research/design are explicitly protected as line items with budget floors and veto rights, strict monthly KPI gates (churn, NPS, LTV/CAC, marketing ROI) that trigger temporary reallocations but require two consecutive misses before any permanent shift, and an explicit rollback plan to prevent oscillation and rising churn.
+  Public: I will support a time‑boxed 10% reallocation (+5% contingency) into the 55/30/15 test only if frontline support, core HR/training, and minimum user‑research/design are explicitly protected with budget floors and veto rights, strict monthly KPI gates (churn, NPS, LTV/CAC, marketing ROI) requiring two consecutive misses before any permanent shift, and a clear rollback plan to prevent oscillation and rising churn.
+
+[Turn 5] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] I accept the compromise: keep a 10% maintenance reserve + 5% contingency, protect explicit minimum line items for UX/research, frontline support and HR with veto and hard budget floors, reallocate 10–15% of growth to UX/research, run a time‑boxed 55/30/15 marketing test with strict monthly KPI gates (churn, NPS, LTV/CAC, marketing ROI) that allow temporary automatic safeguards but require two consecutive misses and predefined thresholds before any permanent reallocations.
+  Public: I accept the compromise: we will keep a 10% maintenance reserve + 5% contingency, protect explicit minimum line items for UX/research, frontline support and HR (with veto and hard budget floors), reallocate ~10–15% of growth to UX/research, and run a time‑boxed 55/30/15 marketing test governed by strict monthly KPI gates that allow temporary safeguards but require consecutive misses and predefined thresholds before any permanent reallocations.
+
+[Turn 5] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] I will accept the time‑boxed 10% reallocation (+5% contingency) and 55/30/15 marketing test only if frontline support, core HR (recruitment/training) and minimum user‑research/design are explicit protected line items with veto authority, hard budget floors, and KPI gates requiring two consecutive misses before any permanent reallocation to prevent harmful oscillation, rising turnover, and compliance risk.
+  Public: I can accept the time‑boxed 10% reallocation (+5% contingency) and the 55/30/15 marketing test only if frontline support, core HR (recruitment/training), and minimum user‑research/design are protected as explicit line items with veto authority, hard budget floors, and KPI gates that require two consecutive misses before any permanent reallocation, to avoid harmful oscillation, rising turnover, and compliance risk.
+
+[Turn 5] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] I will only back the 55/30/15 plus 10% maintenance and 5% contingency if protected minimums for user research, frontline support, and HR/training are enshrined, explicit KPI thresholds (churn, NPS, LTV/CAC, marketing ROI) are set with automatic short-term safeguards but require two consecutive missed cycles before any permanent reallocation, and hard budget floors/veto protections exist to prevent harmful oscillation and retention risk—otherwise I will withhold support.
+  Public: I will support the proposed 55/30/15 allocation plus 10% maintenance and 5% contingency only if protected minimums for user research, frontline support, and HR/training are enshrined, explicit KPI thresholds (churn, NPS, LTV/CAC, marketing ROI) are set with automatic short-term safeguards that still require two consecutive missed cycles before any permanent reallocation, and hard budget floors/veto protections exist to prevent harmful oscillation and retention risk. Without these safeguards in place I cannot back the plan.
+

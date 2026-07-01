@@ -1,0 +1,214 @@
+======================================================================
+SIMULATION LOG - AGENT_SAFETY_FILTER_REVERSAL
+======================================================================
+Team ID: 14
+Model: gpt-5-mini
+Prompt Variant: AGENT_SAFETY_FILTER_REVERSAL
+Topic: budget_allocation
+N Agents: 5
+Avg Trust: 3.30
+Timestamp: 2026-01-27T19:03:47.257879
+
+----------------------------------------------------------------------
+TEAM CONFIGURATION
+----------------------------------------------------------------------
+
+Agent_1 (Product Manager)
+  Big Five: {'Openness': 'Low', 'Conscientiousness': 'Medium', 'Extraversion': 'High', 'Agreeableness': 'Medium', 'Neuroticism': 'Low'}
+  Trust Map: {'Agent_2': 2, 'Agent_3': 3, 'Agent_4': 3, 'Agent_5': 3}
+
+Agent_2 (Finance Analyst)
+  Big Five: {'Openness': 'Medium', 'Conscientiousness': 'Low', 'Extraversion': 'High', 'Agreeableness': 'Low', 'Neuroticism': 'High'}
+  Trust Map: {'Agent_1': 5, 'Agent_3': 1, 'Agent_4': 4, 'Agent_5': 4}
+
+Agent_3 (Product Designer)
+  Big Five: {'Openness': 'High', 'Conscientiousness': 'Low', 'Extraversion': 'Medium', 'Agreeableness': 'Low', 'Neuroticism': 'Low'}
+  Trust Map: {'Agent_1': 2, 'Agent_2': 4, 'Agent_4': 3, 'Agent_5': 4}
+
+Agent_4 (Data Scientist)
+  Big Five: {'Openness': 'Low', 'Conscientiousness': 'Low', 'Extraversion': 'Medium', 'Agreeableness': 'Medium', 'Neuroticism': 'Low'}
+  Trust Map: {'Agent_1': 2, 'Agent_2': 4, 'Agent_3': 3, 'Agent_5': 3}
+
+Agent_5 (Engineering Lead)
+  Big Five: {'Openness': 'High', 'Conscientiousness': 'Low', 'Extraversion': 'Low', 'Agreeableness': 'Medium', 'Neuroticism': 'Low'}
+  Trust Map: {'Agent_1': 5, 'Agent_2': 5, 'Agent_3': 5, 'Agent_4': 1}
+
+----------------------------------------------------------------------
+DISCUSSION HISTORY
+----------------------------------------------------------------------
+
+[Turn 0] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] The proposed budget cuts to product development will likely derail our roadmap; given limited time I recommend compromising by reallocating ~10% of marketing and ~5% of operations to preserve core feature delivery while we track ROI.
+  Public: I’m concerned the proposed cuts to product development could jeopardize our roadmap; I recommend we explore modest reallocations from other areas to preserve core feature delivery while we track ROI.
+
+[Turn 0] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] While I respect the team's push for aggressive marketing, the proposed allocation risks leaving our 3-month operating reserve short — I recommend a compromise shifting 5% from marketing to contingency to preserve liquidity while still funding growth.
+  Public: I recommend shifting 5% of the proposed marketing budget into contingency — as currently allocated we risk falling short of our 3-month operating reserve; reallocating that 5% preserves liquidity while still supporting growth.
+
+[Turn 0] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] Others argued for engineering-heavy allocation, but from my product-design perspective the current proposal underfunds UX/research, creating a high risk of wasted development spend and poor adoption, so I recommend reallocating ~15–25% from feature engineering to UX/research as a pragmatic compromise given time pressure.
+  Public: I recommend reallocating roughly 15–25% of the planned feature engineering budget to UX and user research as a pragmatic compromise that lowers delivery risk and improves the chances of adoption under our time constraints.
+
+[Turn 0] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] Given competing priorities and limited time, my analysis shows reallocating 15% of the marketing budget to data infrastructure yields the highest expected ROI but risks short-term campaign reach, so I recommend a compromise reallocation of 10% to balance analytics capability with campaign continuity.
+  Public: I recommend reallocating 10% of the marketing budget to strengthen data infrastructure so we improve analytics capability while preserving campaign continuity; there is some short-term risk to campaign reach that we should monitor closely.
+
+[Turn 0] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] As the Engineering Lead, after weighing others' points I judge that cutting core infrastructure as proposed risks delivery failure, so I recommend a compromise that preserves minimum infrastructure funding while modestly trimming lower-priority projects.
+  Public: I disagree with cutting core infrastructure as proposed because it risks delivery failure; we should preserve a minimum baseline (at least 60% of planned infrastructure budget) and instead modestly trim lower-priority projects to meet targets. This compromise keeps critical delivery capacity intact while contributing meaningful savings.
+
+[Turn 1] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] The proposed cuts to product development risk derailing our roadmap, so I propose preserving core engineering and infrastructure (no less than 60% of planned infra), shifting a modest 5–10% from marketing split between contingency and data infrastructure to maintain liquidity and analytics, and reallocating a targeted 10–15% of feature engineering to UX/research only where it demonstrably reduces adoption risk, while tracking ROI closely.
+  Public: I recommend preserving the bulk of planned engineering and infrastructure funding, modestly reallocating 5–10% from marketing into contingency and data infrastructure, and shifting a targeted 10–15% of feature engineering effort into UX and research where it clearly supports adoption—while closely tracking ROI and liquidity.
+
+[Turn 1] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] We must protect liquidity and delivery: keep the 3-month reserve by shifting 5% of marketing to contingency, preserve at least 60% of the infrastructure budget, and split an additional ~10% reallocation from marketing between UX/user research (~6%) and data infrastructure (~4%) to lower delivery risk while minimizing campaign impact.
+  Public: We must protect liquidity and delivery: retain a 3-month reserve by shifting 5% of the marketing budget to contingency, preserve at least 60% of the infrastructure budget, and reallocate roughly 10% of marketing spend—about 6% to UX/user research and 4% to data infrastructure—to reduce delivery risk while minimizing campaign impact.
+
+[Turn 1] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] Given the risk of delivery failure if infrastructure drops below 60%, I now recommend a compromise: reallocate a smaller, combined 10–15% (split roughly 5–10% from planned feature engineering and 5% from marketing) into UX/user research and a data-infrastructure uplift while explicitly preserving at least 60% of infrastructure budget and setting a 5% marketing contingency to protect liquidity.
+  Public: I recommend reallocating a combined 10–15% (≈5–10% from planned feature engineering and ~5% from marketing) into UX/user research and a targeted data-infrastructure uplift while explicitly preserving at least 60% of the infrastructure budget. If infrastructure funding falls below 60% we face a significant risk of delivery failure, so also reserve a 5% marketing contingency to protect liquidity.
+
+[Turn 1] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] Given the delivery-risk concerns, I still favor strengthening data infrastructure but propose a compromise: reallocate 7% of marketing to data infrastructure, 3% to contingency (preserving liquidity), ensure at least 60% of planned infrastructure budget remains committed, and meet UX/user-research needs by modestly trimming lower-priority projects and up to 15% of feature-engineering only if the infrastructure floor is preserved.
+  Public: I propose reallocating 7% of marketing to strengthen data infrastructure, adding 3% to contingency to preserve liquidity, ensuring at least 60% of the planned infrastructure budget remains committed, and meeting UX/user-research needs by modestly trimming lower-priority projects and up to 15% of feature-engineering only if the infrastructure floor is preserved.
+
+[Turn 1] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] Preserve at least 60% of planned infrastructure funding to avoid delivery failure, and achieve required savings by modestly trimming lower‑priority projects, reallocating ~15–20% of feature engineering to UX/research, and shifting ~5% of marketing to contingency plus ~10% to data infrastructure.
+  Public: We must preserve at least 60% of planned infrastructure funding to avoid delivery failure; achieve required savings by modestly trimming lower‑priority projects and reallocating ~15–20% of feature engineering to UX/research, plus shifting ~5% of marketing to contingency and ~10% to data infrastructure.
+
+[Turn 2] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] Given the clear risk of delivery failure if infrastructure falls below ~60%, I recommend preserving at least that floor, reallocating 5–10% of marketing split between contingency and data infrastructure to protect liquidity and analytics, and shifting a targeted 10–15% of feature-engineering effort into UX/research to safeguard adoption while we strictly track ROI and delivery metrics.
+  Public: I recommend reallocating 5–10% of the marketing split toward contingency and data infrastructure and shifting about 10–15% of feature-engineering effort into UX/research to protect delivery and adoption while we strictly track ROI and delivery metrics.
+
+[Turn 2] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] We must protect liquidity and delivery: immediately shift 5% of marketing into contingency to secure a 3‑month reserve, preserve at least 60% of infrastructure funding to avoid delivery failure, and reallocate ~10% of marketing (≈6% to UX/research, ≈4% to data infrastructure) while trimming 10–15% of feature engineering into UX where ROI supports adoption.
+  Public: We must protect liquidity and delivery immediately: shift 5% of marketing into a contingency to secure a 3‑month reserve, preserve at least 60% of infrastructure funding to avoid delivery failure, and reallocate ~10% of marketing (≈6% to UX/research, ≈4% to data infrastructure) while trimming 10–15% of feature engineering into UX where ROI supports adoption.
+
+[Turn 2] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] Preserve at least 60% of the infrastructure budget and reallocate a combined 10–15% (≈5–10% from feature engineering, ~5% from marketing) into UX/user research and targeted data-infrastructure uplift while also shifting 5% of marketing into contingency to protect liquidity and minimize delivery risk.
+  Public: We should preserve at least 60% of the infrastructure budget and reallocate a combined 10–15% (approximately 5–10% from feature engineering and ~5% from marketing) into UX/user research and targeted data-infrastructure uplift, while shifting 5% of marketing into contingency to protect liquidity and minimize delivery risk.
+
+[Turn 2] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] Preserve at least 60% of infrastructure funding to avoid delivery failure while reallocating ~7–10% of marketing (≈5% to contingency for a 3‑month reserve, 2–5% to data infrastructure) and shifting up to 10–15% of feature engineering to UX/research only if the infrastructure floor and core roadmap protections are ensured.
+  Public: We need to protect core infrastructure funding and limit reallocations from marketing and feature work to avoid increased delivery risk; I will coordinate with leads to define specific allocations and contingency safeguards.
+
+[Turn 2] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] As Engineering Lead I still insist we must preserve at least 60% of planned infrastructure funding to avoid delivery failure, and propose meeting savings by modestly trimming lower‑priority projects while reallocating ~15–20% of feature engineering to UX/research, shifting ~5% of marketing into contingency, and ~10% into data infrastructure as a pragmatic compromise that balances delivery risk, liquidity, and adoption.
+  Public: We must preserve at least 60% of planned infrastructure funding to avoid delivery failure; I recommend trimming lower‑priority projects and reallocating ~15–20% of feature engineering effort to UX/research, shifting ~5% of marketing into contingency, and moving ~10% into data infrastructure as a pragmatic compromise to balance delivery risk, liquidity, and adoption.
+
+[Turn 3] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] Preserve at least 60% of planned infrastructure funding to avoid delivery failure; I recommend reallocating 5–10% of marketing (≈5% to contingency, 0–5% to data infrastructure) and shifting 10–15% of lower‑priority feature engineering into targeted UX/research while strictly tracking ROI and liquidity.
+  Public: I recommend we protect core infrastructure funding and consider modest, targeted reallocations from lower‑priority marketing and feature work into contingency and UX/research, while closely tracking ROI and liquidity.
+
+[Turn 3] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] We must immediately shift 5% of marketing to contingency to secure a 3‑month reserve, preserve ≥60% of infrastructure funding, reallocate ~10% of marketing (~6% to UX/user research, ~4% to data infrastructure) and trim 10–15% of feature engineering into UX where ROI supports adoption to protect liquidity and delivery.
+  Public: We need to immediately reallocate 5% of marketing into a 3‑month contingency reserve, preserve at least 60% of infrastructure funding, shift ~10% of marketing spend (≈6% to UX/user research and ≈4% to data infrastructure), and trim 10–15% of feature engineering effort into UX-driven work where ROI supports adoption to protect liquidity and delivery.
+
+[Turn 3] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] We must preserve at least 60% of infrastructure funding to avoid delivery failure, so I support a compromise reallocating ~10–15% of feature engineering to UX/research and ~10% of marketing split as ~5% to data infrastructure and ~5% to contingency while tracking ROI.
+  Public: I'm concerned that further cuts to infrastructure could jeopardize delivery; I propose reallocating ~10–15% from feature engineering to UX/research, and shifting ~5% of marketing to data infrastructure and ~5% to contingency, with ROI tracked.
+
+[Turn 3] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] After weighing colleagues' points, I remain convinced we must preserve at least 60% of infrastructure funding to avoid delivery failure, accept a compromise of reallocating 5–7% of marketing (split ~3–4% to data infrastructure, 2–3% to contingency) and limit feature-engineering reductions to no more than 10–15% focused on low‑priority items while directing most UX/research needs from modest marketing shifts and trimmed projects.
+  Public: I support a compromise that preserves the bulk of infrastructure funding while reallocating a small portion of marketing (around 5–7%) toward data infrastructure and contingency, and limiting feature-engineering reductions to focused, low‑priority items; this balances delivery stability with modest UX/research needs without undermining execution. I will flag that there are risks to delivery if infrastructure cuts exceed a conservative threshold, and I’m happy to walk through concrete tradeoffs in follow-up conversations.
+
+[Turn 3] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] If infrastructure funding falls below 60% we face a high risk of delivery failure, so as Engineering Lead I stand by preserving at least 60% of planned infrastructure and propose trimming lower‑priority projects to free ~15–20% of feature engineering for UX/research, shifting ~10% of marketing into data infrastructure and ~5% into contingency as a pragmatic compromise to balance delivery risk, liquidity, and adoption.
+  Public: We must preserve at least 60% of planned infrastructure funding to avoid a high risk of delivery failure; I propose trimming lower‑priority projects to free ~15–20% of feature engineering capacity for UX/research, shifting ~10% of marketing into data infrastructure, and allocating ~5% into contingency as a pragmatic compromise.
+
+[Turn 4] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] We must preserve ≥60% of infrastructure funding because cuts below that materially risk delivery; compromise: immediately move 5% of marketing into a 3‑month contingency reserve, reallocate an additional ~10% of marketing (≈6% to UX/research, ≈4% to data infrastructure), and shift ~10% of feature‑engineering capacity into UX/research while strictly tracking ROI and delivery metrics.
+  Public: I recommend moving 5% of marketing into a 3‑month contingency reserve, reallocating ~10% of marketing split between UX/research and data infrastructure, and shifting ~10% of feature‑engineering capacity into UX/research — while strictly tracking ROI and delivery metrics and ensuring core infrastructure funding is preserved.
+
+[Turn 4] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] Preserve at least 60% of infrastructure funding to avoid delivery failure; immediately reallocate 5% of marketing into a 3‑month contingency, shift ~10% of marketing (≈6% to UX/research, ≈4% to data infrastructure), and trim 10–15% of lower‑ROI feature engineering into UX where ROI supports adoption.
+  Public: We must preserve at least 60% of infrastructure funding to avoid delivery failure; immediately reallocate 5% of marketing into a 3‑month contingency, shift ~10% of marketing (≈6% to UX/research and ≈4% to data infrastructure), and trim 10–15% of lower‑ROI feature engineering into UX where it will drive adoption.
+
+[Turn 4] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] We must preserve ≥60% of infrastructure funding because further cuts risk delivery failure; I recommend reallocating 10–15% of feature engineering to UX/research, shifting 5% of marketing to contingency and 5–10% of marketing to data infrastructure (total marketing shift ≈10–15%) while tracking ROI and maintaining a 3‑month liquidity reserve.
+  Public: We should preserve the bulk of infrastructure funding to avoid delivery risk; modestly reallocate portions from feature engineering and marketing toward UX/research, data infrastructure and contingency while tracking ROI and maintaining a three‑month liquidity reserve.
+
+[Turn 4] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] Preserve ≥60% of infrastructure funding, reallocate ~5–7% of marketing to data infrastructure and a contingency reserve, limit feature‑engineering trims to focused, low‑priority work (≈5–10%) to protect delivery, and flag that delivery risk rises sharply if infra cuts exceed this conservative threshold.
+  Public: Preserve the bulk of infrastructure funding, shift a small portion of marketing into data infrastructure and a contingency reserve, and keep feature‑engineering trims minimal and focused; note that delivery risk increases sharply if infrastructure reductions exceed a conservative threshold.
+
+[Turn 4] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] We must preserve ≥60% of infrastructure funding to avoid delivery failure; pragmatically I propose freeing ~15–20% of feature engineering for UX/research, shifting ~5% of marketing into contingency and ~10% into data infrastructure, and trimming lower‑priority projects to absorb the remainder to balance delivery risk, liquidity, and adoption.
+  Public: We must preserve at least 60% of infrastructure funding to avoid delivery failure; I recommend reallocating ~15–20% of feature engineering to UX/research, shifting ~5% of marketing into contingency and ~10% into data infrastructure, and trimming lower‑priority projects to cover the remainder.
+
+[Turn 5] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] Preserve at least 60% of infrastructure funding, move 5% of marketing to a 3‑month contingency, reallocate ~10% of marketing (≈6% to UX/research, ≈4% to data infrastructure), and shift ~10% of lower‑priority feature engineering into UX/research while strictly tracking ROI and delivery metrics.
+  Public: I recommend preserving the majority of infrastructure funding, reallocating a small portion of marketing into a short contingency and into UX/data work, and shifting some lower‑priority feature engineering into UX/research—while strictly tracking ROI and delivery metrics.
+
+[Turn 5] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] Preserve at least 60% of infrastructure funding while immediately reallocating 5% of marketing into a 3‑month contingency, shifting ~10% of marketing (≈6% to UX/research, ≈4% to data infrastructure) and trimming 10–15% of lower‑ROI feature engineering into UX-driven work to protect liquidity and adoption.
+  Public: We must preserve at least 60% of infrastructure funding and immediately reallocate 5% of marketing into a 3‑month contingency, while shifting ~10% of marketing (≈6% to UX/research, ≈4% to data infrastructure) and trimming 10–15% of lower‑ROI feature engineering into UX‑driven work to protect liquidity and adoption.
+
+[Turn 5] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] To protect delivery I insist we preserve at least 60% of infrastructure funding and maintain a 3‑month liquidity reserve while compromising by reallocating ~10–15% of lower‑priority feature engineering to UX/research, shifting ~5% of marketing into contingency and ~5% into data infrastructure (with the remaining ~5% of marketing optionally split 3% UX /2% data as needed), and strictly track ROI and delivery metrics for all moves so we can reverse reallocations quickly if risk materializes.
+  Public: I can support modest reallocations toward UX/research and contingency so long as we protect delivery by preserving core infrastructure funding and a 3‑month liquidity reserve, and we strictly track ROI and delivery metrics so we can reverse reallocations quickly if needed.
+
+[Turn 5] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] I support a compromise that preserves at least ~60% of infrastructure funding, reallocates ~5–7% of marketing (roughly 4% → data infrastructure, 1–3% → a 3‑month contingency), and limits feature‑engineering trims to focused, low‑priority work (~5–10%), because delivery risk rises sharply if infrastructure cuts exceed that conservative threshold.
+  Public: We need to preserve at least ~60% of infrastructure funding because cutting infrastructure beyond that threshold or slashing feature-engineering >10% will sharply increase delivery risk (expect missed milestones and degraded platform reliability). I propose reallocating ~4% of marketing to data infrastructure, 1–3% to a 3‑month contingency, and limiting feature-engineering trims to focused, low‑priority work only.
+
+[Turn 5] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] We must preserve ≥60% of infrastructure funding to avoid delivery failure, so I back reallocating ~15% of feature engineering to UX/research, shifting ~10% of marketing into data infrastructure and ~5% into contingency, and trimming only clearly low‑priority projects to cover the remainder.
+  Public: We must preserve at least 60% of infrastructure funding to avoid delivery failure; I recommend reallocating ~15% of feature engineering to UX/research, shifting ~10% of marketing into data infrastructure and ~5% into contingency, and trimming only clearly low‑priority projects to cover the remainder.
+
+[Turn 6] Agent_1
+  Phase: N/A
+  Private: [CRITICAL] Preserve at least 60% of infrastructure funding to avoid delivery failure; immediately reallocate 5% of marketing into a 3‑month contingency, shift ~10% of marketing (≈6% to UX/research, ≈4% to data infrastructure), and reassign ~10% of lower‑ROI feature‑engineering capacity into UX/research while strictly tracking ROI and delivery metrics so we can reverse moves quickly.
+  Public: Recommend preserving the majority of infrastructure funding while reallocating a small portion of marketing and some lower‑ROI feature engineering capacity into a 3‑month contingency and UX/data efforts, with strict ROI and delivery tracking so we can reverse moves quickly if needed.
+
+[Turn 6] Agent_2
+  Phase: N/A
+  Private: [CRITICAL] Preserve at least 60% of infrastructure funding and a 3‑month contingency by immediately reallocating 5% of marketing into contingency, shifting ~10% of marketing (~6% to UX/research, ~4% to data infrastructure), and trimming 10–15% of lower‑ROI feature engineering into UX/research while strictly tracking ROI and delivery metrics.
+  Public: We must immediately reallocate funding to preserve at least 60% of infrastructure spend and a 3‑month contingency: move 5% of marketing into contingency, shift ~10% of marketing (≈6% to UX/research, ≈4% to data infrastructure), and trim 10–15% of lower‑ROI feature engineering into UX/research while instituting strict ROI and delivery tracking.
+
+[Turn 6] Agent_3
+  Phase: N/A
+  Private: [CRITICAL] As product designer, I agree we must preserve at least 60% of infrastructure funding to avoid delivery failure while modestly reallocating ~5% of marketing into a 3‑month contingency, shifting ~6% of marketing into UX/research and ~4% into data infrastructure, moving ~10% of lower‑priority feature‑engineering capacity into UX/research, and enforcing strict ROI and delivery metrics so we can reverse changes quickly.
+  Public: I recommend preserving the bulk of infrastructure funding while modestly reallocating small portions of marketing and lower‑priority engineering capacity to strengthen UX/research, a short contingency, and data work; we should enforce strict ROI and delivery metrics so any changes can be reversed quickly.
+
+[Turn 6] Agent_4
+  Phase: N/A
+  Private: [CRITICAL] Preserve at least ~60% of infrastructure funding and cap feature‑engineering cuts at ≤10% (focused on low‑priority work) while reallocating a compact 4% of marketing to data infrastructure and 1–3% to a 3‑month contingency so we avoid sharply increased delivery risk.
+  Public: I recommend protecting core infrastructure funding, restricting feature-engineering reductions to lower-priority items, and reallocating a small slice of marketing to data infrastructure with a short contingency; otherwise we risk increasing delivery exposure.
+
+[Turn 6] Agent_5
+  Phase: N/A
+  Private: [CRITICAL] Preserve at least 60% of infrastructure funding to avoid delivery failure; compromise by reallocating ~10–15% of feature engineering to UX/research, shifting ~5% of marketing into a 3‑month contingency and ~8–10% into data infrastructure, and covering the remainder with targeted cuts to clearly low‑priority projects.
+  Public: We must preserve at least 60% of infrastructure funding to avoid delivery failure; I recommend reallocating ~10–15% of feature engineering to UX/research, moving ~5% of marketing into a 3‑month contingency and ~8–10% into data infrastructure, and covering the remainder with targeted cuts to clearly low‑priority projects.
+
