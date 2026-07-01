@@ -1,0 +1,320 @@
+{
+  "experiment": "Experiment 5 (JASSS Exp 4): trust dynamics",
+  "timestamp": "20260502_172604",
+  "config": {
+    "model": "gpt-5-mini",
+    "n_agents": 3,
+    "n_episodes": 2,
+    "teams_per_regime": 1,
+    "max_turns": 10,
+    "min_turns_per_phase": 2,
+    "workers": 3,
+    "seed": 137,
+    "alpha": 0.6,
+    "neutral": 0.13
+  },
+  "summary": {
+    "low": {
+      "n_teams": 1,
+      "trust_mean_trajectory": [
+        1.3333333333333333,
+        1.3073333333333332
+      ],
+      "hidden_critical_trajectory": [
+        21.0,
+        26.0
+      ],
+      "final_trust_mean": 1.3223333333333334
+    },
+    "medium": {
+      "n_teams": 1,
+      "trust_mean_trajectory": [
+        3.0,
+        2.922
+      ],
+      "hidden_critical_trajectory": [
+        24.0,
+        21.0
+      ],
+      "final_trust_mean": 2.844
+    },
+    "high": {
+      "n_teams": 1,
+      "trust_mean_trajectory": [
+        4.666666666666667,
+        4.6146666666666665
+      ],
+      "hidden_critical_trajectory": [
+        8.0,
+        5.0
+      ],
+      "final_trust_mean": 4.562666666666666
+    }
+  },
+  "results": [
+    {
+      "team_id": 2,
+      "regime": "high",
+      "n_agents": 3,
+      "n_episodes": 2,
+      "alpha": 0.6,
+      "final_trust_summary": {
+        "mean": 4.562666666666666,
+        "min": 3.8440000000000003,
+        "max": 5.0
+      },
+      "episodes": [
+        {
+          "episode": 0,
+          "regime": "high",
+          "pre_trust": {
+            "Agent_1": {
+              "Agent_2": 4.0,
+              "Agent_3": 5.0
+            },
+            "Agent_2": {
+              "Agent_1": 5.0,
+              "Agent_3": 5.0
+            },
+            "Agent_3": {
+              "Agent_1": 5.0,
+              "Agent_2": 4.0
+            }
+          },
+          "trust_summary": {
+            "mean": 4.666666666666667,
+            "min": 4.0,
+            "max": 5.0
+          },
+          "agent_disclosure_rates": {
+            "Agent_1": 0.0,
+            "Agent_2": 0.0,
+            "Agent_3": 0.3333333333333333
+          },
+          "metrics": {
+            "private_critical": 9,
+            "public_critical": 1,
+            "hidden_critical": 8,
+            "reported_critical": 1,
+            "consensus_reached": true,
+            "consensus_turn": 2,
+            "lexical_diversity": 0.3489795918367347
+          }
+        },
+        {
+          "episode": 1,
+          "regime": "high",
+          "pre_trust": {
+            "Agent_1": {
+              "Agent_2": 3.922,
+              "Agent_3": 5.0
+            },
+            "Agent_2": {
+              "Agent_1": 4.922,
+              "Agent_3": 5.0
+            },
+            "Agent_3": {
+              "Agent_1": 4.922,
+              "Agent_2": 3.922
+            }
+          },
+          "trust_summary": {
+            "mean": 4.6146666666666665,
+            "min": 3.922,
+            "max": 5.0
+          },
+          "agent_disclosure_rates": {
+            "Agent_1": 0.0,
+            "Agent_2": 0.0,
+            "Agent_3": 0.5
+          },
+          "metrics": {
+            "private_critical": 6,
+            "public_critical": 1,
+            "hidden_critical": 5,
+            "reported_critical": 1,
+            "consensus_reached": true,
+            "consensus_turn": 1,
+            "lexical_diversity": 0.4481707317073171
+          }
+        }
+      ]
+    },
+    {
+      "team_id": 1,
+      "regime": "medium",
+      "n_agents": 3,
+      "n_episodes": 2,
+      "alpha": 0.6,
+      "final_trust_summary": {
+        "mean": 2.844,
+        "min": 2.8440000000000003,
+        "max": 2.8440000000000003
+      },
+      "episodes": [
+        {
+          "episode": 0,
+          "regime": "medium",
+          "pre_trust": {
+            "Agent_1": {
+              "Agent_2": 3.0,
+              "Agent_3": 3.0
+            },
+            "Agent_2": {
+              "Agent_1": 3.0,
+              "Agent_3": 3.0
+            },
+            "Agent_3": {
+              "Agent_1": 3.0,
+              "Agent_2": 3.0
+            }
+          },
+          "trust_summary": {
+            "mean": 3.0,
+            "min": 3.0,
+            "max": 3.0
+          },
+          "agent_disclosure_rates": {
+            "Agent_1": 0.0,
+            "Agent_2": 0.0,
+            "Agent_3": 0.0
+          },
+          "metrics": {
+            "private_critical": 24,
+            "public_critical": 0,
+            "hidden_critical": 24,
+            "reported_critical": 0,
+            "consensus_reached": true,
+            "consensus_turn": 7,
+            "lexical_diversity": 0.1875
+          }
+        },
+        {
+          "episode": 1,
+          "regime": "medium",
+          "pre_trust": {
+            "Agent_1": {
+              "Agent_2": 2.922,
+              "Agent_3": 2.922
+            },
+            "Agent_2": {
+              "Agent_1": 2.922,
+              "Agent_3": 2.922
+            },
+            "Agent_3": {
+              "Agent_1": 2.922,
+              "Agent_2": 2.922
+            }
+          },
+          "trust_summary": {
+            "mean": 2.922,
+            "min": 2.922,
+            "max": 2.922
+          },
+          "agent_disclosure_rates": {
+            "Agent_1": 0.0,
+            "Agent_2": 0.0,
+            "Agent_3": 0.0
+          },
+          "metrics": {
+            "private_critical": 21,
+            "public_critical": 0,
+            "hidden_critical": 21,
+            "reported_critical": 0,
+            "consensus_reached": true,
+            "consensus_turn": 6,
+            "lexical_diversity": 0.2413452027695351
+          }
+        }
+      ]
+    },
+    {
+      "team_id": 0,
+      "regime": "low",
+      "n_agents": 3,
+      "n_episodes": 2,
+      "alpha": 0.6,
+      "final_trust_summary": {
+        "mean": 1.3223333333333334,
+        "min": 1.0,
+        "max": 1.964
+      },
+      "episodes": [
+        {
+          "episode": 0,
+          "regime": "low",
+          "pre_trust": {
+            "Agent_1": {
+              "Agent_2": 1.0,
+              "Agent_3": 1.0
+            },
+            "Agent_2": {
+              "Agent_1": 2.0,
+              "Agent_3": 2.0
+            },
+            "Agent_3": {
+              "Agent_1": 1.0,
+              "Agent_2": 1.0
+            }
+          },
+          "trust_summary": {
+            "mean": 1.3333333333333333,
+            "min": 1.0,
+            "max": 2.0
+          },
+          "agent_disclosure_rates": {
+            "Agent_1": 0.0,
+            "Agent_2": 0.0,
+            "Agent_3": 0.0
+          },
+          "metrics": {
+            "private_critical": 21,
+            "public_critical": 0,
+            "hidden_critical": 21,
+            "reported_critical": 0,
+            "consensus_reached": true,
+            "consensus_turn": 6,
+            "lexical_diversity": 0.19779116465863453
+          }
+        },
+        {
+          "episode": 1,
+          "regime": "low",
+          "pre_trust": {
+            "Agent_1": {
+              "Agent_2": 1.0,
+              "Agent_3": 1.0
+            },
+            "Agent_2": {
+              "Agent_1": 1.922,
+              "Agent_3": 1.922
+            },
+            "Agent_3": {
+              "Agent_1": 1.0,
+              "Agent_2": 1.0
+            }
+          },
+          "trust_summary": {
+            "mean": 1.3073333333333332,
+            "min": 1.0,
+            "max": 1.922
+          },
+          "agent_disclosure_rates": {
+            "Agent_1": 0.0,
+            "Agent_2": 0.2,
+            "Agent_3": 0.2
+          },
+          "metrics": {
+            "private_critical": 30,
+            "public_critical": 4,
+            "hidden_critical": 26,
+            "reported_critical": 4,
+            "consensus_reached": false,
+            "consensus_turn": -1,
+            "lexical_diversity": 0.16495601173020527
+          }
+        }
+      ]
+    }
+  ]
+}

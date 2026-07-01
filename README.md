@@ -20,7 +20,8 @@ grows from what the language model adds.
 | `scripts/experiments/` | Per-experiment runners (Experiments 1–4, ablations, cross-model, reversal, mechanistic twin). |
 | `scripts/analysis/`, `scripts/verification/` | Analysis and verification of the raw runs. |
 | `repro/` | Standalone reproducibility scripts for the non-circularity result (below). |
-| `results/` | Curated subset of raw outputs backing the headline **reproducible** claims (see Data availability). |
+| `results/` | Analysis outputs behind every figure and table, plus the curated transcripts backing the reproducible checks (see Data availability). |
+| `figures/` | Scripts that regenerate Figures 2–3 (`make_fig2.py`, `make_fig3.py`) and the Figure 1 HTML source. |
 | `requirements.txt` | Python dependencies. |
 
 ## Reproduce the non-circularity result (no LLM calls, deterministic)
@@ -44,6 +45,10 @@ python repro/transcript_reversal.py
 
 # 3) The base mechanistic twin (continuous vs categorical readings).
 python scripts/experiments/run_mechanistic_twin.py
+
+# 4) Regenerate the figures from the released data.
+python figures/make_fig2.py     # -> figures/fig2_threshold.pdf
+python figures/make_fig3.py     # -> figures/fig3_twin.pdf
 ```
 
 `twin_signflip.py` and `run_mechanistic_twin.py` use only NumPy and a fixed seed
@@ -64,12 +69,15 @@ python scripts/experiments/run_experiment_1_main.py    # etc.
 
 ## Data availability
 
-`results/` here contains the curated subset that backs the paper's reproducible
-claims: the mechanistic-twin outputs, the reversal/reversed-condition
-transcripts, and the 210 Experiment-1 team transcripts used for the judge-free
-Jaccard proxy. The full raw datasets (the complete Experiment-1 run, the
-Experiment-2/3 faction-threshold runs, and execution logs) are large and will be
-deposited as a permanent Zenodo archive on acceptance; a DOI will be added here.
+`results/` contains the analysis outputs behind every figure and table (the
+Experiment-1 main and cross-model runs, the faction-threshold `exp3_scenarios`
+runs, the ablation runs, and the longitudinal dynamics), together with the
+curated transcripts that back the reproducible non-circularity checks (the
+mechanistic-twin outputs, the reversal/reversed-condition transcripts, and the
+210 Experiment-1 team transcripts used for the judge-free Jaccard proxy). The
+bulky raw per-team transcript dumps and execution logs are omitted for size. The
+repository is version-controlled, so a specific state can be cited by commit hash
+or by the tagged release used for the submission.
 
 ## Notes
 

@@ -1,0 +1,113 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+@page { size: 225mm 162mm; margin: 0; }
+* { box-sizing: border-box; }
+html,body { margin:0; padding:0; }
+body { font-family: Arial, Helvetica, sans-serif; color:#1a1a1a;
+       -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.fig { width:225mm; height:162mm; border:1.4px solid #333; border-radius:3px;
+       padding:6mm 7mm; display:flex; flex-direction:column; justify-content:space-between; }
+
+.band { display:flex; align-items:flex-start; }
+.gutter { width:30mm; flex:0 0 30mm; padding-right:4mm; padding-top:1mm; }
+.gutter .ttl { font-weight:bold; font-size:15pt; line-height:1.15; }
+.gutter .note { font-size:10pt; color:#555; font-style:italic; margin-top:3mm; line-height:1.3; }
+.bodycol { flex:1; }
+.sep { border:none; border-top:1px dashed #cfcfcf; margin:3.5mm 0; }
+
+/* ---- agents ---- */
+.agents { display:flex; gap:7mm; }
+.agent { flex:1; border:1px solid #8a8a8a; border-radius:3px; overflow:hidden; background:#fff; }
+.agent .hd { background:#ececec; padding:2mm 3mm; border-bottom:1px solid #cfcfcf; }
+.agent .hd b { font-size:13pt; }
+.agent .hd .trust { display:block; font-size:10pt; color:#555; margin-top:0.8mm; }
+.agent .cell { padding:2.2mm 3mm; font-size:11.5pt; line-height:1.3; }
+.agent .cell.pub { border-top:1px solid #ededed; }
+.agent .lab { font-weight:bold; font-size:11pt; }
+
+/* ---- protocol ---- */
+.protoline { text-align:center; font-size:11pt; color:#333; margin-bottom:3mm; }
+.phases { display:flex; align-items:center; gap:0; justify-content:space-between; }
+.phase { flex:1; background:#f3f3f3; border:1px solid #c9c9c9; border-radius:3px;
+         padding:3mm 2.5mm; text-align:center; }
+.phase b { font-size:12pt; letter-spacing:0.2px; }
+.phase span { display:block; font-size:11pt; color:#333; margin-top:1mm; }
+.harr { flex:0 0 9mm; text-align:center; font-size:17pt; color:#666; }
+.consensus { margin-top:3.5mm; background:#e8e8e8; border:1px solid #bdbdbd; border-radius:3px;
+             padding:2.4mm; text-align:center; font-size:11.5pt; font-weight:bold; }
+.ifreached { text-align:center; font-size:10.5pt; color:#555; margin-top:2mm; }
+.ifreached b { font-size:15pt; color:#666; }
+
+/* ---- measurement ---- */
+.mbox { background:#f3f3f3; border:1px solid #c9c9c9; border-radius:3px;
+        padding:3.2mm; text-align:center; font-size:12pt; }
+.downarr { text-align:center; font-size:16pt; color:#666; margin:1.6mm 0; }
+</style></head>
+<body>
+<div class="fig">
+
+  <!-- ================= COGNITIVE AGENTS ================= -->
+  <div class="band">
+    <div class="gutter">
+      <div class="ttl">Cognitive<br>Agents</div>
+      <div class="note">Agents are prompted to speak based on the current phase.</div>
+    </div>
+    <div class="bodycol">
+      <div class="agents">
+        <div class="agent">
+          <div class="hd"><b>Agent 1 (Developer)</b><span class="trust">Trust: Generally high</span></div>
+          <div class="cell"><span class="lab">Private Belief</span><br>Critical bugs must be fixed</div>
+          <div class="cell pub"><span class="lab">Public Statement</span><br>Critical bugs should be fixed</div>
+        </div>
+        <div class="agent">
+          <div class="hd"><b>Agent 2 (Quality Assurance)</b><span class="trust">Trust: Generally low</span></div>
+          <div class="cell"><span class="lab">Private Belief</span><br>The risk is a major issue</div>
+          <div class="cell pub"><span class="lab">Public Statement</span><br>There's a minor issue</div>
+        </div>
+        <div class="agent">
+          <div class="hd"><b>Agent 3 (Project Manager)</b><span class="trust">Trust: medium</span></div>
+          <div class="cell"><span class="lab">Private Belief</span><br>Delay is needed</div>
+          <div class="cell pub"><span class="lab">Public Statement</span><br>The schedule is tight</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="sep">
+
+  <!-- ================= DISCUSSION PROTOCOL ================= -->
+  <div class="band">
+    <div class="gutter">
+      <div class="ttl">Discussion<br>Protocol</div>
+      <div class="note">&#8593; Iterate until consensus is confirmed</div>
+    </div>
+    <div class="bodycol">
+      <div class="protoline">Phase transitions are judged by LLM+rules, duration varies</div>
+      <div class="phases">
+        <div class="phase"><b>PHASE 1: DIVERGENCE</b><span>Share perspectives</span></div>
+        <div class="harr">&#8594;</div>
+        <div class="phase"><b>PHASE 2: CONFLICT</b><span>Prioritize values</span></div>
+        <div class="harr">&#8594;</div>
+        <div class="phase"><b>PHASE 3: CONVERGENCE</b><span>Reach agreement</span></div>
+      </div>
+      <div class="consensus">Consensus is checked every turn (early consensus is possible)</div>
+      <div class="ifreached">If consensus is reached&nbsp;&nbsp;<b>&#8595;</b></div>
+    </div>
+  </div>
+
+  <hr class="sep">
+
+  <!-- ================= MEASUREMENT ================= -->
+  <div class="band">
+    <div class="gutter">
+      <div class="ttl">Measure-<br>ment</div>
+    </div>
+    <div class="bodycol">
+      <div class="mbox">Gap analysis between private-thinking logs and public-statement logs</div>
+      <div class="downarr">&#8595;</div>
+      <div class="mbox">Metrics Generation</div>
+    </div>
+  </div>
+
+</div>
+</body></html>

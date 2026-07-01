@@ -1,0 +1,30 @@
+{
+  "experiment": "Experiment 1: Requirements + Edmondson Validation",
+  "timestamp": "20260122_181454",
+  "config": {
+    "model": "gpt-5-mini",
+    "max_turns": 20,
+    "min_turns_per_phase": 2,
+    "teams_per_n": 30,
+    "n_sizes": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "analysis": {
+    "requirements": {
+      "R1_convergence": {
+        "rate": 100.0,
+        "pass": true
+      },
+      "R2_trust_dependency": {
+        "r": -0.12759752765930799,
+        "p": 0.03612775386227457,
+        "pass": 
