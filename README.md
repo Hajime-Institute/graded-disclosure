@@ -116,9 +116,13 @@ runs, the ablation runs, and the longitudinal dynamics), together with the
 curated transcripts that back the reproducible non-circularity checks (the
 mechanistic-twin outputs, the reversal/reversed-condition transcripts, and the
 210 Experiment-1 team transcripts used for the judge-free Jaccard proxy). The
-bulky raw per-team transcript dumps and execution logs are omitted for size. The
-repository is version-controlled, so a specific state can be cited by commit hash
-or by the tagged release used for the submission.
+bulky raw per-team transcript dumps and execution logs are attached as archive
+assets to the tagged release
+([Releases](https://github.com/Hajime-Institute/graded-disclosure/releases)):
+`exp1_team_transcripts.tar.gz` (every Experiment-1 arm, including the
+open-weight arms) and `execution_logs.tar.gz`. The repository is
+version-controlled, so a specific state can be cited by commit hash or by the
+tagged release used for the submission.
 
 ## Notes
 
