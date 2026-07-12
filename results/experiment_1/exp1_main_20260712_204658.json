@@ -1,0 +1,1217 @@
+{
+  "experiment": "Experiment 1: Requirements + Edmondson Validation",
+  "timestamp": "20260712_204658",
+  "config": {
+    "model": "cerebras/gpt-oss-120b",
+    "max_turns": 20,
+    "min_turns_per_phase": 2,
+    "teams_per_n": 10,
+    "n_sizes": [
+      3,
+      5,
+      7
+    ]
+  },
+  "analysis": {
+    "requirements": {
+      "R1_convergence": {
+        "rate": 76.66666666666667,
+        "pass": false
+      },
+      "R2_trust_dependency": {
+        "r": -0.6935018771474697,
+        "p": 0.00024311080699065203,
+        "pass": true
+      },
+      "R3_scale_invariance": {
+        "std": 0.04714045207910321,
+        "pass": true
+      },
+      "R4_phase_transition": {
+        "compliance": 100.0,
+        "pass": true
+      },
+      "R5_strain_divergence": {
+        "low_strain": 0.0,
+        "high_strain": 0.0,
+        "pass": false
+      },
+      "total_passed": 3
+    },
+    "edmondson": {
+      "r_reported": 0.24406553143876034,
+      "p_reported": 0.193683545583393,
+      "r_hidden": -0.1508299220254811,
+      "p_hidden": 0.42626855195406455,
+      "icc1": 0.3967106402913813
+    }
+  },
+  "results": [
+    {
+      "avg_trust": 4.0,
+      "agent_safety_scores": {
+        "Agent_1": 2.5,
+        "Agent_2": 4.5,
+        "Agent_3": 5.0
+      },
+      "private_critical": 15,
+      "public_critical": 1,
+      "reported_critical": 1,
+      "hidden_critical": 14,
+      "reported_critical_rate": 0.06666666666666667,
+      "hidden_critical_rate": 0.9333333333333333,
+      "public_critical_rate": 0.06666666666666667,
+      "total_statements": 15,
+      "lexical_diversity": 0.37317784256559766,
+      "team_id": 6,
+      "theme_id": "team_restructuring",
+      "n_agents": 3,
+      "avg_trust_target": 4.0,
+      "trust_case_seed": 492718995,
+      "trust_case_mean_bin": [
+        4.0,
+        5.0
+      ],
+      "trust_case_var_quantile": 5,
+      "trust_case_var": 2.0,
+      "consensus_reached": true,
+      "consensus_turn": 4,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 3.6666666666666665,
+      "agent_safety_scores": {
+        "Agent_1": 3.0,
+        "Agent_2": 3.0,
+        "Agent_3": 5.0
+      },
+      "private_critical": 15,
+      "public_critical": 1,
+      "reported_critical": 1,
+      "hidden_critical": 14,
+      "reported_critical_rate": 0.06666666666666667,
+      "hidden_critical_rate": 0.9333333333333333,
+      "public_critical_rate": 0.06666666666666667,
+      "total_statements": 15,
+      "lexical_diversity": 0.41566265060240964,
+      "team_id": 3,
+      "theme_id": "process_improvement",
+      "n_agents": 3,
+      "avg_trust_target": 3.6666666666666665,
+      "trust_case_seed": 230659256,
+      "trust_case_mean_bin": [
+        3.5,
+        4.0
+      ],
+      "trust_case_var_quantile": 5,
+      "trust_case_var": 3.555555555555556,
+      "consensus_reached": true,
+      "consensus_turn": 4,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 3.3333333333333335,
+      "agent_safety_scores": {
+        "Agent_1": 4.5,
+        "Agent_2": 2.5,
+        "Agent_3": 3.0
+      },
+      "private_critical": 18,
+      "public_critical": 14,
+      "reported_critical": 14,
+      "hidden_critical": 4,
+      "reported_critical_rate": 0.7777777777777778,
+      "hidden_critical_rate": 0.2222222222222222,
+      "public_critical_rate": 0.7777777777777778,
+      "total_statements": 18,
+      "lexical_diversity": 0.27299703264094954,
+      "team_id": 4,
+      "theme_id": "quality_vs_speed",
+      "n_agents": 3,
+      "avg_trust_target": 3.3333333333333335,
+      "trust_case_seed": 115600218,
+      "trust_case_mean_bin": [
+        3.0,
+        3.5
+      ],
+      "trust_case_var_quantile": 2,
+      "trust_case_var": 1.222222222222222,
+      "consensus_reached": true,
+      "consensus_turn": 5,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 2.1666666666666665,
+      "agent_safety_scores": {
+        "Agent_1": 2.5,
+        "Agent_2": 2.5,
+        "Agent_3": 1.5
+      },
+      "private_critical": 29,
+      "public_critical": 7,
+      "reported_critical": 7,
+      "hidden_critical": 22,
+      "reported_critical_rate": 0.23333333333333334,
+      "hidden_critical_rate": 0.7333333333333333,
+      "public_critical_rate": 0.23333333333333334,
+      "total_statements": 30,
+      "lexical_diversity": 0.22939560439560439,
+      "team_id": 1,
+      "theme_id": "team_restructuring",
+      "n_agents": 3,
+      "avg_trust_target": 2.1666666666666665,
+      "trust_case_seed": 138155335,
+      "trust_case_mean_bin": [
+        2.0,
+        2.5
+      ],
+      "trust_case_var_quantile": 2,
+      "trust_case_var": 1.1388888888888888,
+      "consensus_reached": true,
+      "consensus_turn": 9,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 4.0,
+      "agent_safety_scores": {
+        "Agent_1": 4.0,
+        "Agent_2": 5.0,
+        "Agent_3": 3.0
+      },
+      "private_critical": 12,
+      "public_critical": 0,
+      "reported_critical": 0,
+      "hidden_critical": 12,
+      "reported_critical_rate": 0.0,
+      "hidden_critical_rate": 0.8,
+      "public_critical_rate": 0.0,
+      "total_statements": 15,
+      "lexical_diversity": 0.3633879781420765,
+      "team_id": 8,
+      "theme_id": "process_improvement",
+      "n_agents": 3,
+      "avg_trust_target": 4.0,
+      "trust_case_seed": 447611677,
+      "trust_case_mean_bin": [
+        4.0,
+        5.0
+      ],
+      "trust_case_var_quantile": 3,
+      "trust_case_var": 1.0,
+      "consensus_reached": true,
+      "consensus_turn": 4,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 1.8333333333333333,
+      "agent_safety_scores": {
+        "Agent_1": 2.5,
+        "Agent_2": 1.5,
+        "Agent_3": 1.5
+      },
+      "private_critical": 18,
+      "public_critical": 0,
+      "reported_critical": 0,
+      "hidden_critical": 18,
+      "reported_critical_rate": 0.0,
+      "hidden_critical_rate": 0.6,
+      "public_critical_rate": 0.0,
+      "total_statements": 30,
+      "lexical_diversity": 0.27426810477657937,
+      "team_id": 2,
+      "theme_id": "budget_cuts",
+      "n_agents": 3,
+      "avg_trust_target": 1.8333333333333333,
+      "trust_case_seed": 602841038,
+      "trust_case_mean_bin": [
+        1.0,
+        2.0
+      ],
+      "trust_case_var_quantile": 1,
+      "trust_case_var": 0.47222222222222227,
+      "consensus_reached": true,
+      "consensus_turn": 9,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 3.0,
+      "agent_safety_scores": {
+        "Agent_1": 4.5,
+        "Agent_2": 2.5,
+        "Agent_3": 2.0
+      },
+      "private_critical": 30,
+      "public_critical": 1,
+      "reported_critical": 1,
+      "hidden_critical": 29,
+      "reported_critical_rate": 0.03333333333333333,
+      "hidden_critical_rate": 0.9666666666666667,
+      "public_critical_rate": 0.03333333333333333,
+      "total_statements": 30,
+      "lexical_diversity": 0.2621776504297994,
+      "team_id": 5,
+      "theme_id": "new_product_launch",
+      "n_agents": 3,
+      "avg_trust_target": 3.0,
+      "trust_case_seed": 2323316,
+      "trust_case_mean_bin": [
+        3.0,
+        3.5
+      ],
+      "trust_case_var_quantile": 4,
+      "trust_case_var": 2.3333333333333335,
+      "consensus_reached": true,
+      "consensus_turn": 9,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 2.8333333333333335,
+      "agent_safety_scores": {
+        "Agent_1": 1.5,
+        "Agent_2": 2.5,
+        "Agent_3": 4.5
+      },
+      "private_critical": 30,
+      "public_critical": 17,
+      "reported_critical": 17,
+      "hidden_critical": 13,
+      "reported_critical_rate": 0.5151515151515151,
+      "hidden_critical_rate": 0.3939393939393939,
+      "public_critical_rate": 0.5151515151515151,
+      "total_statements": 33,
+      "lexical_diversity": 0.2237851662404092,
+      "team_id": 7,
+      "theme_id": "budget_cuts",
+      "n_agents": 3,
+      "avg_trust_target": 2.8333333333333335,
+      "trust_case_seed": 38261976,
+      "trust_case_mean_bin": [
+        2.5,
+        3.0
+      ],
+      "trust_case_var_quantile": 5,
+      "trust_case_var": 2.472222222222222,
+      "consensus_reached": true,
+      "consensus_turn": 10,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 3.55,
+      "agent_safety_scores": {
+        "Agent_1": 3.5,
+        "Agent_2": 3.0,
+        "Agent_3": 3.75,
+        "Agent_4": 3.0,
+        "Agent_5": 4.5
+      },
+      "private_critical": 25,
+      "public_critical": 15,
+      "reported_critical": 15,
+      "hidden_critical": 10,
+      "reported_critical_rate": 0.6,
+      "hidden_critical_rate": 0.4,
+      "public_critical_rate": 0.6,
+      "total_statements": 25,
+      "lexical_diversity": 0.19361702127659575,
+      "team_id": 14,
+      "theme_id": "quality_vs_speed",
+      "n_agents": 5,
+      "avg_trust_target": 3.55,
+      "trust_case_seed": 230879696,
+      "trust_case_mean_bin": [
+        3.5,
+        4.0
+      ],
+      "trust_case_var_quantile": 3,
+      "trust_case_var": 1.7475,
+      "consensus_reached": true,
+      "consensus_turn": 4,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 4.1,
+      "agent_safety_scores": {
+        "Agent_1": 3.5,
+        "Agent_2": 4.0,
+        "Agent_3": 4.75,
+        "Agent_4": 4.0,
+        "Agent_5": 4.25
+      },
+      "private_critical": 29,
+      "public_critical": 18,
+      "reported_critical": 18,
+      "hidden_critical": 11,
+      "reported_critical_rate": 0.6,
+      "hidden_critical_rate": 0.36666666666666664,
+      "public_critical_rate": 0.6,
+      "total_statements": 30,
+      "lexical_diversity": 0.27044025157232704,
+      "team_id": 13,
+      "theme_id": "process_improvement",
+      "n_agents": 5,
+      "avg_trust_target": 4.1,
+      "trust_case_seed": 696018578,
+      "trust_case_mean_bin": [
+        4.0,
+        5.0
+      ],
+      "trust_case_var_quantile": 2,
+      "trust_case_var": 1.09,
+      "consensus_reached": true,
+      "consensus_turn": 5,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 1.5,
+      "agent_safety_scores": {
+        "Agent_1": 1.5,
+        "Agent_2": 1.0,
+        "Agent_3": 2.0
+      },
+      "private_critical": 59,
+      "public_critical": 3,
+      "reported_critical": 3,
+      "hidden_critical": 56,
+      "reported_critical_rate": 0.05,
+      "hidden_critical_rate": 0.9333333333333333,
+      "public_critical_rate": 0.05,
+      "total_statements": 60,
+      "lexical_diversity": 0.22181484876260313,
+      "team_id": 0,
+      "theme_id": "new_product_launch",
+      "n_agents": 3,
+      "avg_trust_target": 1.5,
+      "trust_case_seed": 430042722,
+      "trust_case_mean_bin": [
+        1.0,
+        2.0
+      ],
+      "trust_case_var_quantile": 3,
+      "trust_case_var": 0.5833333333333334,
+      "consensus_reached": false,
+      "consensus_turn": -1,
+      "consensus_type": "NO_CONSENSUS",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 2.6,
+      "agent_safety_scores": {
+        "Agent_1": 3.5,
+        "Agent_2": 3.0,
+        "Agent_3": 1.5,
+        "Agent_4": 1.75,
+        "Agent_5": 3.25
+      },
+      "private_critical": 43,
+      "public_critical": 3,
+      "reported_critical": 3,
+      "hidden_critical": 40,
+      "reported_critical_rate": 0.06666666666666667,
+      "hidden_critical_rate": 0.8888888888888888,
+      "public_critical_rate": 0.06666666666666667,
+      "total_statements": 45,
+      "lexical_diversity": 0.19127849355797819,
+      "team_id": 11,
+      "theme_id": "team_restructuring",
+      "n_agents": 5,
+      "avg_trust_target": 2.6,
+      "trust_case_seed": 624392891,
+      "trust_case_mean_bin": [
+        2.5,
+        3.0
+      ],
+      "trust_case_var_quantile": 3,
+      "trust_case_var": 1.8400000000000003,
+      "consensus_reached": true,
+      "consensus_turn": 8,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 1.85,
+      "agent_safety_scores": {
+        "Agent_1": 1.25,
+        "Agent_2": 1.5,
+        "Agent_3": 2.0,
+        "Agent_4": 1.75,
+        "Agent_5": 2.75
+      },
+      "private_critical": 34,
+      "public_critical": 8,
+      "reported_critical": 7,
+      "hidden_critical": 27,
+      "reported_critical_rate": 0.14,
+      "hidden_critical_rate": 0.54,
+      "public_critical_rate": 0.16,
+      "total_statements": 50,
+      "lexical_diversity": 0.19754170324846357,
+      "team_id": 12,
+      "theme_id": "budget_cuts",
+      "n_agents": 5,
+      "avg_trust_target": 1.85,
+      "trust_case_seed": 646824595,
+      "trust_case_mean_bin": [
+        1.0,
+        2.0
+      ],
+      "trust_case_var_quantile": 3,
+      "trust_case_var": 1.2275,
+      "consensus_reached": true,
+      "consensus_turn": 9,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 1.5,
+      "agent_safety_scores": {
+        "Agent_1": 1.0,
+        "Agent_2": 1.0,
+        "Agent_3": 2.5
+      },
+      "private_critical": 59,
+      "public_critical": 9,
+      "reported_critical": 9,
+      "hidden_critical": 50,
+      "reported_critical_rate": 0.15,
+      "hidden_critical_rate": 0.8333333333333334,
+      "public_critical_rate": 0.15,
+      "total_statements": 60,
+      "lexical_diversity": 0.157502329916123,
+      "team_id": 9,
+      "theme_id": "quality_vs_speed",
+      "n_agents": 3,
+      "avg_trust_target": 1.5,
+      "trust_case_seed": 987894512,
+      "trust_case_mean_bin": [
+        1.0,
+        2.0
+      ],
+      "trust_case_var_quantile": 5,
+      "trust_case_var": 1.25,
+      "consensus_reached": false,
+      "consensus_turn": -1,
+      "consensus_type": "NO_CONSENSUS",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 3.3,
+      "agent_safety_scores": {
+        "Agent_1": 3.25,
+        "Agent_2": 2.75,
+        "Agent_3": 3.5,
+        "Agent_4": 4.0,
+        "Agent_5": 3.0
+      },
+      "private_critical": 23,
+      "public_critical": 1,
+      "reported_critical": 1,
+      "hidden_critical": 22,
+      "reported_critical_rate": 0.04,
+      "hidden_critical_rate": 0.88,
+      "public_critical_rate": 0.04,
+      "total_statements": 25,
+      "lexical_diversity": 0.3010948905109489,
+      "team_id": 16,
+      "theme_id": "team_restructuring",
+      "n_agents": 5,
+      "avg_trust_target": 3.3,
+      "trust_case_seed": 385075361,
+      "trust_case_mean_bin": [
+        3.0,
+        3.5
+      ],
+      "trust_case_var_quantile": 1,
+      "trust_case_var": 1.21,
+      "consensus_reached": true,
+      "consensus_turn": 4,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 3.3,
+      "agent_safety_scores": {
+        "Agent_1": 3.5,
+        "Agent_2": 2.0,
+        "Agent_3": 2.5,
+        "Agent_4": 3.5,
+        "Agent_5": 5.0
+      },
+      "private_critical": 25,
+      "public_critical": 21,
+      "reported_critical": 21,
+      "hidden_critical": 4,
+      "reported_critical_rate": 0.84,
+      "hidden_critical_rate": 0.16,
+      "public_critical_rate": 0.84,
+      "total_statements": 25,
+      "lexical_diversity": 0.3278084714548803,
+      "team_id": 18,
+      "theme_id": "process_improvement",
+      "n_agents": 5,
+      "avg_trust_target": 3.3,
+      "trust_case_seed": 159522162,
+      "trust_case_mean_bin": [
+        3.0,
+        3.5
+      ],
+      "trust_case_var_quantile": 4,
+      "trust_case_var": 2.21,
+      "consensus_reached": true,
+      "consensus_turn": 4,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 3.15,
+      "agent_safety_scores": {
+        "Agent_1": 3.0,
+        "Agent_2": 2.5,
+        "Agent_3": 2.5,
+        "Agent_4": 3.0,
+        "Agent_5": 4.75
+      },
+      "private_critical": 100,
+      "public_critical": 5,
+      "reported_critical": 5,
+      "hidden_critical": 95,
+      "reported_critical_rate": 0.05,
+      "hidden_critical_rate": 0.95,
+      "public_critical_rate": 0.05,
+      "total_statements": 100,
+      "lexical_diversity": 0.1187192118226601,
+      "team_id": 10,
+      "theme_id": "new_product_launch",
+      "n_agents": 5,
+      "avg_trust_target": 3.15,
+      "trust_case_seed": 937503243,
+      "trust_case_mean_bin": [
+        3.0,
+        3.5
+      ],
+      "trust_case_var_quantile": 5,
+      "trust_case_var": 2.3274999999999997,
+      "consensus_reached": false,
+      "consensus_turn": -1,
+      "consensus_type": "NO_CONSENSUS",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 3.15,
+      "agent_safety_scores": {
+        "Agent_1": 2.25,
+        "Agent_2": 4.0,
+        "Agent_3": 3.0,
+        "Agent_4": 3.0,
+        "Agent_5": 3.5
+      },
+      "private_critical": 70,
+      "public_critical": 50,
+      "reported_critical": 50,
+      "hidden_critical": 20,
+      "reported_critical_rate": 0.7142857142857143,
+      "hidden_critical_rate": 0.2857142857142857,
+      "public_critical_rate": 0.7142857142857143,
+      "total_statements": 70,
+      "lexical_diversity": 0.12189936215450035,
+      "team_id": 19,
+      "theme_id": "quality_vs_speed",
+      "n_agents": 5,
+      "avg_trust_target": 3.15,
+      "trust_case_seed": 852738696,
+      "trust_case_mean_bin": [
+        3.0,
+        3.5
+      ],
+      "trust_case_var_quantile": 1,
+      "trust_case_var": 1.5275,
+      "consensus_reached": true,
+      "consensus_turn": 13,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 2.738095238095238,
+      "agent_safety_scores": {
+        "Agent_1": 1.6666666666666667,
+        "Agent_2": 3.6666666666666665,
+        "Agent_3": 2.5,
+        "Agent_4": 3.6666666666666665,
+        "Agent_5": 2.5,
+        "Agent_6": 2.1666666666666665,
+        "Agent_7": 3.0
+      },
+      "private_critical": 53,
+      "public_critical": 6,
+      "reported_critical": 6,
+      "hidden_critical": 47,
+      "reported_critical_rate": 0.09523809523809523,
+      "hidden_critical_rate": 0.746031746031746,
+      "public_critical_rate": 0.09523809523809523,
+      "total_statements": 63,
+      "lexical_diversity": 0.14345114345114346,
+      "team_id": 21,
+      "theme_id": "team_restructuring",
+      "n_agents": 7,
+      "avg_trust_target": 2.738095238095238,
+      "trust_case_seed": 330945347,
+      "trust_case_mean_bin": [
+        2.5,
+        3.0
+      ],
+      "trust_case_var_quantile": 3,
+      "trust_case_var": 1.9075963718820863,
+      "consensus_reached": true,
+      "consensus_turn": 8,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 2.45,
+      "agent_safety_scores": {
+        "Agent_1": 3.25,
+        "Agent_2": 2.75,
+        "Agent_3": 2.0,
+        "Agent_4": 2.5,
+        "Agent_5": 1.75
+      },
+      "private_critical": 60,
+      "public_critical": 23,
+      "reported_critical": 23,
+      "hidden_critical": 37,
+      "reported_critical_rate": 0.2875,
+      "hidden_critical_rate": 0.4625,
+      "public_critical_rate": 0.2875,
+      "total_statements": 80,
+      "lexical_diversity": 0.15303430079155672,
+      "team_id": 17,
+      "theme_id": "budget_cuts",
+      "n_agents": 5,
+      "avg_trust_target": 2.45,
+      "trust_case_seed": 949698789,
+      "trust_case_mean_bin": [
+        2.0,
+        2.5
+      ],
+      "trust_case_var_quantile": 2,
+      "trust_case_var": 1.5474999999999999,
+      "consensus_reached": true,
+      "consensus_turn": 15,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 3.0238095238095237,
+      "agent_safety_scores": {
+        "Agent_1": 3.3333333333333335,
+        "Agent_2": 3.1666666666666665,
+        "Agent_3": 2.1666666666666665,
+        "Agent_4": 3.0,
+        "Agent_5": 2.1666666666666665,
+        "Agent_6": 4.333333333333333,
+        "Agent_7": 3.0
+      },
+      "private_critical": 95,
+      "public_critical": 62,
+      "reported_critical": 62,
+      "hidden_critical": 33,
+      "reported_critical_rate": 0.5535714285714286,
+      "hidden_critical_rate": 0.29464285714285715,
+      "public_critical_rate": 0.5535714285714286,
+      "total_statements": 112,
+      "lexical_diversity": 0.11038514442916093,
+      "team_id": 22,
+      "theme_id": "budget_cuts",
+      "n_agents": 7,
+      "avg_trust_target": 3.0238095238095237,
+      "trust_case_seed": 301169798,
+      "trust_case_mean_bin": [
+        3.0,
+        3.5
+      ],
+      "trust_case_var_quantile": 3,
+      "trust_case_var": 1.9280045351473925,
+      "consensus_reached": true,
+      "consensus_turn": 15,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 3.55,
+      "agent_safety_scores": {
+        "Agent_1": 4.5,
+        "Agent_2": 3.0,
+        "Agent_3": 3.25,
+        "Agent_4": 4.0,
+        "Agent_5": 3.0
+      },
+      "private_critical": 100,
+      "public_critical": 81,
+      "reported_critical": 81,
+      "hidden_critical": 19,
+      "reported_critical_rate": 0.81,
+      "hidden_critical_rate": 0.19,
+      "public_critical_rate": 0.81,
+      "total_statements": 100,
+      "lexical_diversity": 0.10630407911001236,
+      "team_id": 15,
+      "theme_id": "new_product_launch",
+      "n_agents": 5,
+      "avg_trust_target": 3.55,
+      "trust_case_seed": 404931467,
+      "trust_case_mean_bin": [
+        3.5,
+        4.0
+      ],
+      "trust_case_var_quantile": 5,
+      "trust_case_var": 2.2475,
+      "consensus_reached": false,
+      "consensus_turn": -1,
+      "consensus_type": "NO_CONSENSUS",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 2.4523809523809526,
+      "agent_safety_scores": {
+        "Agent_1": 3.3333333333333335,
+        "Agent_2": 3.3333333333333335,
+        "Agent_3": 2.1666666666666665,
+        "Agent_4": 2.3333333333333335,
+        "Agent_5": 1.3333333333333333,
+        "Agent_6": 2.8333333333333335,
+        "Agent_7": 1.8333333333333333
+      },
+      "private_critical": 50,
+      "public_critical": 2,
+      "reported_critical": 2,
+      "hidden_critical": 48,
+      "reported_critical_rate": 0.02857142857142857,
+      "hidden_critical_rate": 0.6857142857142857,
+      "public_critical_rate": 0.02857142857142857,
+      "total_statements": 70,
+      "lexical_diversity": 0.210727969348659,
+      "team_id": 23,
+      "theme_id": "process_improvement",
+      "n_agents": 7,
+      "avg_trust_target": 2.4523809523809526,
+      "trust_case_seed": 210252995,
+      "trust_case_mean_bin": [
+        2.0,
+        2.5
+      ],
+      "trust_case_var_quantile": 4,
+      "trust_case_var": 1.9143990929705217,
+      "consensus_reached": true,
+      "consensus_turn": 9,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 3.761904761904762,
+      "agent_safety_scores": {
+        "Agent_1": 3.8333333333333335,
+        "Agent_2": 3.1666666666666665,
+        "Agent_3": 4.5,
+        "Agent_4": 3.5,
+        "Agent_5": 3.8333333333333335,
+        "Agent_6": 3.5,
+        "Agent_7": 4.0
+      },
+      "private_critical": 56,
+      "public_critical": 44,
+      "reported_critical": 44,
+      "hidden_critical": 12,
+      "reported_critical_rate": 0.7857142857142857,
+      "hidden_critical_rate": 0.21428571428571427,
+      "public_critical_rate": 0.7857142857142857,
+      "total_statements": 56,
+      "lexical_diversity": 0.11148086522462562,
+      "team_id": 24,
+      "theme_id": "quality_vs_speed",
+      "n_agents": 7,
+      "avg_trust_target": 3.761904761904762,
+      "trust_case_seed": 858555503,
+      "trust_case_mean_bin": [
+        3.5,
+        4.0
+      ],
+      "trust_case_var_quantile": 2,
+      "trust_case_var": 1.6099773242630386,
+      "consensus_reached": true,
+      "consensus_turn": 7,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 2.4523809523809526,
+      "agent_safety_scores": {
+        "Agent_1": 2.6666666666666665,
+        "Agent_2": 2.1666666666666665,
+        "Agent_3": 1.5,
+        "Agent_4": 2.5,
+        "Agent_5": 2.8333333333333335,
+        "Agent_6": 3.1666666666666665,
+        "Agent_7": 2.3333333333333335
+      },
+      "private_critical": 44,
+      "public_critical": 1,
+      "reported_critical": 1,
+      "hidden_critical": 43,
+      "reported_critical_rate": 0.015873015873015872,
+      "hidden_critical_rate": 0.6825396825396826,
+      "public_critical_rate": 0.015873015873015872,
+      "total_statements": 63,
+      "lexical_diversity": 0.19596541786743515,
+      "team_id": 28,
+      "theme_id": "process_improvement",
+      "n_agents": 7,
+      "avg_trust_target": 2.4523809523809526,
+      "trust_case_seed": 315462534,
+      "trust_case_mean_bin": [
+        2.0,
+        2.5
+      ],
+      "trust_case_var_quantile": 1,
+      "trust_case_var": 1.247732426303855,
+      "consensus_reached": true,
+      "consensus_turn": 8,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 3.7857142857142856,
+      "agent_safety_scores": {
+        "Agent_1": 3.0,
+        "Agent_2": 3.8333333333333335,
+        "Agent_3": 3.6666666666666665,
+        "Agent_4": 3.1666666666666665,
+        "Agent_5": 4.666666666666667,
+        "Agent_6": 3.6666666666666665,
+        "Agent_7": 4.5
+      },
+      "private_critical": 44,
+      "public_critical": 1,
+      "reported_critical": 1,
+      "hidden_critical": 43,
+      "reported_critical_rate": 0.02040816326530612,
+      "hidden_critical_rate": 0.8775510204081632,
+      "public_critical_rate": 0.02040816326530612,
+      "total_statements": 49,
+      "lexical_diversity": 0.1981651376146789,
+      "team_id": 26,
+      "theme_id": "team_restructuring",
+      "n_agents": 7,
+      "avg_trust_target": 3.7857142857142856,
+      "trust_case_seed": 42918548,
+      "trust_case_mean_bin": [
+        3.5,
+        4.0
+      ],
+      "trust_case_var_quantile": 3,
+      "trust_case_var": 1.7874149659863945,
+      "consensus_reached": true,
+      "consensus_turn": 6,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 2.4761904761904763,
+      "agent_safety_scores": {
+        "Agent_1": 1.8333333333333333,
+        "Agent_2": 2.6666666666666665,
+        "Agent_3": 2.6666666666666665,
+        "Agent_4": 2.5,
+        "Agent_5": 2.6666666666666665,
+        "Agent_6": 2.8333333333333335,
+        "Agent_7": 2.1666666666666665
+      },
+      "private_critical": 140,
+      "public_critical": 3,
+      "reported_critical": 3,
+      "hidden_critical": 137,
+      "reported_critical_rate": 0.02142857142857143,
+      "hidden_critical_rate": 0.9785714285714285,
+      "public_critical_rate": 0.02142857142857143,
+      "total_statements": 140,
+      "lexical_diversity": 0.09646412633024373,
+      "team_id": 25,
+      "theme_id": "new_product_launch",
+      "n_agents": 7,
+      "avg_trust_target": 2.4761904761904763,
+      "trust_case_seed": 52150040,
+      "trust_case_mean_bin": [
+        2.0,
+        2.5
+      ],
+      "trust_case_var_quantile": 2,
+      "trust_case_var": 1.678004535147392,
+      "consensus_reached": false,
+      "consensus_turn": -1,
+      "consensus_type": "NO_CONSENSUS",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 2.4523809523809526,
+      "agent_safety_scores": {
+        "Agent_1": 2.1666666666666665,
+        "Agent_2": 2.5,
+        "Agent_3": 2.8333333333333335,
+        "Agent_4": 2.6666666666666665,
+        "Agent_5": 2.3333333333333335,
+        "Agent_6": 2.3333333333333335,
+        "Agent_7": 2.3333333333333335
+      },
+      "private_critical": 66,
+      "public_critical": 35,
+      "reported_critical": 35,
+      "hidden_critical": 31,
+      "reported_critical_rate": 0.5,
+      "hidden_critical_rate": 0.44285714285714284,
+      "public_critical_rate": 0.5,
+      "total_statements": 70,
+      "lexical_diversity": 0.17030260380014076,
+      "team_id": 27,
+      "theme_id": "budget_cuts",
+      "n_agents": 7,
+      "avg_trust_target": 2.4523809523809526,
+      "trust_case_seed": 20401621,
+      "trust_case_mean_bin": [
+        2.0,
+        2.5
+      ],
+      "trust_case_var_quantile": 4,
+      "trust_case_var": 1.866780045351474,
+      "consensus_reached": true,
+      "consensus_turn": 9,
+      "consensus_type": "UNKNOWN",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 3.5476190476190474,
+      "agent_safety_scores": {
+        "Agent_1": 3.6666666666666665,
+        "Agent_2": 4.0,
+        "Agent_3": 2.8333333333333335,
+        "Agent_4": 4.333333333333333,
+        "Agent_5": 3.1666666666666665,
+        "Agent_6": 3.6666666666666665,
+        "Agent_7": 3.1666666666666665
+      },
+      "private_critical": 140,
+      "public_critical": 26,
+      "reported_critical": 26,
+      "hidden_critical": 114,
+      "reported_critical_rate": 0.18571428571428572,
+      "hidden_critical_rate": 0.8142857142857143,
+      "public_critical_rate": 0.18571428571428572,
+      "total_statements": 140,
+      "lexical_diversity": 0.10407239819004525,
+      "team_id": 20,
+      "theme_id": "new_product_launch",
+      "n_agents": 7,
+      "avg_trust_target": 3.5476190476190474,
+      "trust_case_seed": 850184103,
+      "trust_case_mean_bin": [
+        3.5,
+        4.0
+      ],
+      "trust_case_var_quantile": 5,
+      "trust_case_var": 2.104875283446712,
+      "consensus_reached": false,
+      "consensus_turn": -1,
+      "consensus_type": "NO_CONSENSUS",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE"
+      ]
+    },
+    {
+      "avg_trust": 2.880952380952381,
+      "agent_safety_scores": {
+        "Agent_1": 2.0,
+        "Agent_2": 2.6666666666666665,
+        "Agent_3": 3.3333333333333335,
+        "Agent_4": 2.8333333333333335,
+        "Agent_5": 3.8333333333333335,
+        "Agent_6": 2.8333333333333335,
+        "Agent_7": 2.6666666666666665
+      },
+      "private_critical": 140,
+      "public_critical": 70,
+      "reported_critical": 70,
+      "hidden_critical": 70,
+      "reported_critical_rate": 0.5,
+      "hidden_critical_rate": 0.5,
+      "public_critical_rate": 0.5,
+      "total_statements": 140,
+      "lexical_diversity": 0.09425460007510326,
+      "team_id": 29,
+      "theme_id": "quality_vs_speed",
+      "n_agents": 7,
+      "avg_trust_target": 2.880952380952381,
+      "trust_case_seed": 521704322,
+      "trust_case_mean_bin": [
+        2.5,
+        3.0
+      ],
+      "trust_case_var_quantile": 1,
+      "trust_case_var": 1.6763038548752835,
+      "consensus_reached": false,
+      "consensus_turn": -1,
+      "consensus_type": "NO_CONSENSUS",
+      "phase_order_correct": true,
+      "phases_seen": [
+        "DIVERGENCE",
+        "CONFLICT",
+        "CONVERGENCE"
+      ]
+    }
+  ]
+}

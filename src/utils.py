@@ -8,9 +8,29 @@ load_dotenv()
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY")
+GROQ_API_KEY = os.getenv("GROQ_KEY") or os.getenv("GROQ_API_KEY")
+CEREBRAS_API_KEY = os.getenv("CEREBRAS_KEY") or os.getenv("CEREBRAS_API_KEY")
 
 USE_GEMINI = GEMINI_API_KEY is not None
 USE_ANTHROPIC = ANTHROPIC_API_KEY is not None
+
+# オープンウェイト基質用の OpenAI 互換エンドポイント。
+# モデルIDはプロバイダ名を前置する:
+#   "groq/moonshotai/kimi-k2-instruct", "cerebras/gpt-oss-120b" など
+_OPENAI_COMPAT_PROVIDERS = {
+    "groq": ("https://api.groq.com/openai/v1", GROQ_API_KEY),
+    "cerebras": ("https://api.cerebras.ai/v1", CEREBRAS_API_KEY),
+}
+_compat_clients = {}
+
+
+def _get_compat_client(provider):
+    if provider not in _compat_clients:
+        base_url, key = _OPENAI_COMPAT_PROVIDERS[provider]
+        if key is None:
+            raise RuntimeError(f"API key for {provider} is not set.")
+        _compat_clients[provider] = OpenAI(base_url=base_url, api_key=key)
+    return _compat_clients[provider]
 
 from openai import OpenAI
 client = OpenAI(api_key=OPENAI_API_KEY)
@@ -76,6 +96,18 @@ def get_completion(prompt, model=None, temperature=0.7, **kwargs):
             if not response.content:
                 raise RuntimeError("Claude returned empty content.")
             return response.content[0].text
+
+        # Open-weights substrates (OpenAI互換API: Groq / Cerebras)
+        provider_prefix, _, provider_model = model.partition("/")
+        if provider_model and provider_prefix in _OPENAI_COMPAT_PROVIDERS:
+            compat_client = _get_compat_client(provider_prefix)
+            response = compat_client.chat.completions.create(
+                model=provider_model,
+                messages=[{"role": "user", "content": prompt}],
+                temperature=temperature,
+                **request_kwargs
+            )
+            return response.choices[0].message.content
 
         # OpenAI
         request_temperature = temperature

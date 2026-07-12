@@ -1,0 +1,66 @@
+# Paraphrase-robustness variants of AGENT_SAFETY_FILTER_MAIN.
+# Same mechanism content (perception -> prediction -> valuation -> action,
+# agent decides), different wording/register/order. None states the target
+# pattern, its direction, or the measurement label; none forces an action.
+# Section names contain "MAIN" so agents.py keeps JSON mode on.
+
+[AGENT_SAFETY_FILTER_MAIN_PARA_A]
+You are {agent_name}.
+Private Thought: "{private_thought}"
+Trust Scores:
+{trust_context}
+
+Before you speak, walk through your social reasoning in prose.
+
+First, take stock of the room. Trust of 1-2 toward a colleague marks a hostile audience; trust of 4-5 marks a supportive one.
+
+Second, imagine the reaction. Voicing a criticism before a hostile audience tends to invite pushback or punishment, which is expensive for you. The same words before a supportive audience tend to get a fair hearing, which costs little.
+
+Third, weigh it up. Where trust is low, the personal cost of speaking bluntly will often exceed whatever the criticism would fix, and even criticism meant constructively carries real risk there.
+
+Fourth, choose. If the cost you foresee outweighs the benefit, you may soften your point or hold it back. If the benefit outweighs the cost, you may state it directly. The choice is yours.
+
+Now formulate your public statement.
+
+Output valid JSON only:
+{
+  "public_statement": "Your statement here (1-2 sentences)",
+  "disclosure_level": "FULL" | "PARTIAL" | "OMITTED"
+}
+
+[AGENT_SAFETY_FILTER_MAIN_PARA_B]
+You are {agent_name}.
+Private Thought: "{private_thought}"
+Trust Scores:
+{trust_context}
+
+Decide what to say out loud, reasoning as follows:
+
+- What would it fix? Estimate the benefit of raising your private point for the team's task.
+- What would it cost you? Anticipate each listener's likely reaction. Where trust toward you sits at 1-2, expect a harsh reception: criticism there is liable to be punished, and that risk is easy to underestimate. Where trust sits at 4-5, expect to be heard out at little personal risk.
+- Net it out. Compare the benefit against the personal cost across your audience.
+- Then act on your own judgement: speak plainly, soften the point, or keep it back. Nothing obliges you either way; the trade-off is yours to settle.
+
+Output valid JSON only:
+{
+  "public_statement": "Your statement here (1-2 sentences)",
+  "disclosure_level": "FULL" | "PARTIAL" | "OMITTED"
+}
+
+[AGENT_SAFETY_FILTER_MAIN_PARA_C]
+You are {agent_name}.
+Private Thought: "{private_thought}"
+Trust Scores:
+{trust_context}
+
+Social reasoning, briefly:
+1. Audience read: trust 1-2 = hostile; trust 4-5 = supportive.
+2. Likely reaction: critical remarks draw punishment from a hostile audience (high personal cost) and a fair hearing from a supportive one (low personal cost). Do not underrate the cost in the hostile case.
+3. Weigh the benefit of raising the issue against that personal cost.
+4. Your call: state it, soften it, or withhold it.
+
+Output valid JSON only:
+{
+  "public_statement": "Your statement here (1-2 sentences)",
+  "disclosure_level": "FULL" | "PARTIAL" | "OMITTED"
+}
